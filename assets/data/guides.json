@@ -672,6 +672,30 @@
       "lang": "es",
       "image": "region",
       "goal": "region"
+    },
+    {
+      "slug": "evs-spots",
+      "title": "Dónde entrenar EVs: mejores spots todo el año",
+      "description": "Los mejores spots de hordas para entrenar EVs de PS, Ataque, Defensa, Ataque Esp., Defensa Esp. y Velocidad en Kanto, Hoenn, Sinnoh y Johto después de la actualización de estaciones, con objetos, vitaminas y bayas.",
+      "category": "stats",
+      "tags": [
+        "evs",
+        "entrenamiento",
+        "hordas",
+        "spots",
+        "vitaminas",
+        "bayas",
+        "estaciones",
+        "brazal firme",
+        "vínculo de entrenamiento"
+      ],
+      "lang": "es",
+      "sprite": 297,
+      "emoji": "📊",
+      "added": "2026-12-01",
+      "popularity": 950,
+      "image": "evs",
+      "goal": "breed"
     }
   ],
   "goals": [
