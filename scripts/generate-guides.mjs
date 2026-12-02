@@ -10,6 +10,7 @@ import { IMG_FALLBACK } from './lib/cards.mjs';
 import { renderMeloetta } from './render-meloetta.mjs';
 import { renderCresselia } from './render-cresselia.mjs';
 import { renderFarmeo } from './render-farmeo.mjs';
+import { renderEvs } from './render-evs.mjs';
 import { renderHooh } from './render-hooh.mjs';
 import { renderRusheo } from './render-rusheo.mjs';
 
@@ -21,7 +22,7 @@ const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replac
 const SPRITE = 'https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/versions/generation-v/black-white/animated/';
 
 // Guías con contenido interactivo propio (slug → renderizador)
-const custom = { 'derrotar-red': renderRed, 'raid-meloetta': renderMeloetta, 'farmeo-gimnasios': renderFarmeo, 'farmeo-gimnasios-2026': renderFarmeo, 'farmeo-gimnasios-starry': renderFarmeo, 'raid-cresselia': renderCresselia, 'farmeo-hooh': renderHooh, 'rusheo-multiregion': renderRusheo };
+const custom = { 'derrotar-red': renderRed, 'raid-meloetta': renderMeloetta, 'farmeo-gimnasios': renderFarmeo, 'farmeo-gimnasios-2026': renderFarmeo, 'farmeo-gimnasios-starry': renderFarmeo, 'evs-spots': renderEvs, 'raid-cresselia': renderCresselia, 'farmeo-hooh': renderHooh, 'rusheo-multiregion': renderRusheo };
 
 function bodyHtml(g) {
   if (custom[g.slug]) return custom[g.slug](g);

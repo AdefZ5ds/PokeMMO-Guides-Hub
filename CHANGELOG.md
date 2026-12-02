@@ -88,3 +88,9 @@
 ## Ronda 10b
 - Fondo del sitio desenfocado (blur 22 px + velo más fuerte) para que no sea notorio; solo se distinguen los colores del bosque.
 - Avisos (`.callout`): fondo de vidrio legible con borde dorado (antes amarillo sobre amarillo).
+
+## Ronda 11 · Nueva guía «Dónde entrenar EVs: mejores spots todo el año»
+- Guía `evs-spots` (objetivo Crianza y entrenamiento, categoría Estadísticas): pestañas laterales Preparación, PS, Ataque, Defensa, At. Esp., Def. Esp. y Velocidad. Contenido en `scripts/content/evs-spots.json`, render en `scripts/render-evs.mjs`.
+- Tabla de vitaminas y bayas con sprite del objeto y luego el nombre; cada spot es una tarjeta con captura del PDF y fila de sprites de los Pokémon que aparecen (con etiqueta «según estación» donde el PDF lo indica).
+- Imágenes extraídas del PDF en `public/img/evs/`, banner y portada desde la ilustración de estaciones del PDF.
+- Créditos: solo el título del documento (sin autor); pendiente que el usuario aporte autor/enlace.

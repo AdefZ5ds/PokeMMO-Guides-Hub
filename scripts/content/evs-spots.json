@@ -1,0 +1,62 @@
+{
+  "title": "Dónde entrenar EVs: mejores spots todo el año",
+  "source": "Guía de EVs en PokeMMO (Post-Actualización de Estaciones)",
+  "intro": "Con la llegada de las estaciones a PokeMMO, los Pokémon cambian de zona según la época del año, lo que movió los lugares clásicos de entrenamiento. Estos spots funcionan en cualquier mes.",
+  "perHorde": "Todos estos lugares tienen un Centro Pokémon pegado y cada horda te da 10 EVs en total (2 por Pokémon), sin importar qué especie salga según la estación.",
+  "need": [
+    { "icon": "🌿", "name": "Dulce Aroma u Ocarina", "text": "Dulce Aroma (en un Pokémon) o una Ocarina para atraer las hordas al instante." },
+    { "icon": "🧹", "name": "Pokémon «limpiador»", "text": "Idealmente nivel 100, con movimientos de área como Surf, Chispazo o Terremoto para derrotar a los 5 de un solo golpe." }
+  ],
+  "tip": "Para no tardar una eternidad entrenando de uno en uno, lo mejor es ir por hordas de 5 Pokémon.",
+  "boosters": [
+    { "item": "Vínculo de Entrenamiento", "text": "Duplica los EVs sin necesidad de que el Pokémon salga a pelear, pero no gana experiencia. Ideal para entrenar Pokémon nivel 1 antes de empezar una historia. Cuesta 1000 PR en la tienda de regalos." },
+    { "item": "Brazal Firme", "text": "También duplica los EVs y sí da experiencia, pero el Pokémon debe entrar al combate (ponlo primero y cámbialo). Se consigue gratis con el buscaobjetos en el gimnasio de Ciudad Verde, Kanto." },
+    { "item": "Repartir Experiencia", "text": "Reparte experiencia y EVs de forma tradicional sin tener que sacar al Pokémon a combatir." }
+  ],
+  "boostersNote": "Puedes equipar estos objetos a todo tu equipo para entrenar a varios Pokémon a la vez mientras uno solo barre las hordas.",
+  "vitamins": "Si tienes dinero de sobra, las vitaminas (como el Carburante) suben 10 EVs de golpe. Si te equivocas de estadística, usa bayas reductoras (como la Baya Tamate) para bajar 10 puntos.",
+  "table": [
+    { "stat": "PS", "vit": "Más PS", "berry": "Baya Grana" },
+    { "stat": "Ataque", "vit": "Proteína", "berry": "Baya Algama" },
+    { "stat": "Defensa", "vit": "Hierro", "berry": "Baya Ispero" },
+    { "stat": "Ataque Esp.", "vit": "Calcio", "berry": "Baya Meluce" },
+    { "stat": "Defensa Esp.", "vit": "Zinc", "berry": "Baya Uvav" },
+    { "stat": "Velocidad", "vit": "Carburante", "berry": "Baya Tamate" }
+  ],
+  "stats": [
+    { "id": "ps", "tab": "❤️ PS", "name": "PS (Puntos de Salud)", "spots": [
+      { "region": "Kanto", "place": "Ruta 14", "img": "kanto-ruta14", "text": "Sales a la derecha de Ciudad Fucsia (necesitas Corte). Aparecen Nidorina junto a Quagsire o Noctowl según la estación.",
+        "mons": [ { "name": "Nidorina", "dex": 30 }, { "name": "Quagsire", "dex": 195, "tag": "según estación" }, { "name": "Noctowl", "dex": 164, "tag": "según estación" } ], "join": "Quagsire o Noctowl" },
+      { "region": "Hoenn", "place": "Calle Victoria", "img": "hoenn-calle-victoria", "best": "Recomendada por el creador por comodidad y probabilidad de Hariyama shiny", "text": "Muy cómoda y cerca del Centro Pokémon. Salen Loudred y/o Hariyama.",
+        "mons": [ { "name": "Loudred", "dex": 294 }, { "name": "Hariyama", "dex": 297 } ], "join": "y/o" },
+      { "region": "Sinnoh", "place": "Ciudad Canal", "img": "sinnoh-ciudad-canal", "text": "Solo sal del Centro Pokémon y usa Surf en el puerto para enfrentar hordas de Gastrodon.",
+        "mons": [ { "name": "Gastrodon", "dex": 423 } ] }
+    ] },
+    { "id": "atq", "tab": "⚔️ Ataque", "name": "Ataque", "spots": [
+      { "region": "Sinnoh", "place": "Calle Victoria", "img": "sinnoh-calle-victoria", "img2": "sinnoh-piso1-este", "text": "Entrando desde el Centro Pokémon de la Liga. Salen Rhydon y/o Machoke. En primavera/verano también salen Gabite en otro piso.",
+        "mons": [ { "name": "Rhydon", "dex": 112 }, { "name": "Machoke", "dex": 67 }, { "name": "Gabite", "dex": 444, "tag": "primavera/verano" } ], "join": "Rhydon y/o Machoke" },
+      { "region": "Johto", "place": "Calle Victoria", "img": "johto-calle-victoria", "text": "Igual de cerca del Centro Pokémon de la Liga, con hordas de Ursaring y/o Rhydon.",
+        "mons": [ { "name": "Ursaring", "dex": 217 }, { "name": "Rhydon", "dex": 112 } ], "join": "y/o" }
+    ] },
+    { "id": "def", "tab": "🛡️ Defensa", "name": "Defensa", "spots": [
+      { "region": "Hoenn", "place": "Guarida Magma", "img": "hoenn-guarida-magma", "text": "Salen Torkoal todo el año. El único detalle es que necesitas la Bici Acrobática para llegar.",
+        "mons": [ { "name": "Torkoal", "dex": 324 } ] },
+      { "region": "Kanto", "place": "Calle Victoria", "img": "kanto-calle-victoria", "text": "Más cómoda si no quieres lidiar con la bici. Salen Sandslash y/o Marowak.",
+        "mons": [ { "name": "Sandslash", "dex": 28 }, { "name": "Marowak", "dex": 105 } ], "join": "y/o" }
+    ] },
+    { "id": "atqesp", "tab": "🔮 At. Esp.", "name": "Ataque Especial", "spots": [
+      { "region": "Sinnoh", "place": "Zona Descanso", "img": "sinnoh-zona-descanso", "text": "El único spot fijo todo el año. Solo sal del Centro Pokémon y usa Surf en el río de al lado para farmear Golduck.",
+        "mons": [ { "name": "Golduck", "dex": 55 } ] }
+    ] },
+    { "id": "defesp", "tab": "🔰 Def. Esp.", "name": "Defensa Especial", "spots": [
+      { "region": "Hoenn", "place": "Frente de Batalla", "img": "hoenn-frente-batalla", "text": "El clásico de toda la vida. Usa Surf en el agua para enfrentar hordas de Tentacruel de nivel alto (además te dan buena experiencia).",
+        "mons": [ { "name": "Tentacruel", "dex": 73 } ] }
+    ] },
+    { "id": "vel", "tab": "💨 Velocidad", "name": "Velocidad", "spots": [
+      { "region": "Johto", "place": "Ciudad Endrino", "img": "johto-endrino", "text": "Sal del Centro Pokémon y usa Surf ahí mismo en la ciudad para encontrar hordas de Poliwhirl.",
+        "mons": [ { "name": "Poliwhirl", "dex": 61 } ] },
+      { "region": "Johto", "place": "Monte Plateado", "img": "johto-monte-plateado", "text": "También salen Poliwhirl haciendo Surf y dan más experiencia, pero necesitas tener la Pokédex Nacional completa para entrar.",
+        "mons": [ { "name": "Poliwhirl", "dex": 61 } ] }
+    ] }
+  ]
+}
