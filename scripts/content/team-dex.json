@@ -1,0 +1,43 @@
+{
+  "title": "Team ideal para completar la Pokédex",
+  "source": "El Team Ideal para Completar la Pokédex en PokeMMO",
+  "videoUrl": "https://youtu.be/1GLAXCIyKd0?si=4xU4qAOgb6buCf6C",
+  "webUrl": "https://porygonmatias-debug.github.io/pokedex-team-guide-/",
+  "intro": "Si estás cansado de perder horas completando la Pokédex o gastando una fortuna en ocarinas por separado, este equipo de 6 Pokémon está diseñado para ahorrarte muchísimo tiempo y millones de Pokédólares. Esencialmente, las cuentas secundarias.",
+  "team": [
+    { "name": "Starmie", "dex": 121, "emoji": "🌟", "nature": "Modesta, 2x31 en Ataque Especial y Velocidad", "ability": "Iluminación", "item": null,
+      "moves": ["Surf", "Torbellino", "Buceo", "Cascada"],
+      "role": "La habilidad Iluminación (aumenta un 10% la probabilidad de encontrar Pokémon salvajes más rápido) y sus movimientos cubren absolutamente todas las MO de agua para navegar y explorar sin depender de ocarinas extra." },
+    { "name": "Golurk", "dex": 623, "emoji": "🗿", "nature": "Firme, 2x31 en Ataque y Velocidad", "ability": null, "item": "Banda Focus",
+      "moves": ["Terremoto", "Truco", "Vuelo", "Fuerza"],
+      "role": "Además de darte movilidad con Vuelo y Fuerza, es una máquina para capturar dentro de hordas. Le pasas la Banda Focus al Pokémon que te interesa usando Truco, luego tiras Terremoto para debilitar a toda la horda y dejar a tu objetivo exactamente a 1 PS, listo para capturar (con cuidado si hay enemigos de tipo Volador o con Levitación)." },
+    { "name": "Serperior", "dex": 497, "emoji": "🌿", "nature": "Cualquiera (no entra a pelear, así que no importa)", "ability": null, "item": null,
+      "moves": ["Dulce Aroma (máx. PP)", "Corte", "Despejar", "Destello"],
+      "role": "Es tu Pokémon de utilidad pura en el mapa. Sirve para despejar caminos en bosques o cuevas y, lo más importante, para invocar hordas al instante con Dulce Aroma." },
+    { "name": "Breloom", "dex": 286, "emoji": "🎨", "nature": "Firme, 2x31 en Ataque y Velocidad", "ability": "Antídoto", "item": "Toxisfera",
+      "moves": ["Espora", "Falsotortazo", "Sustituto", "Puño Drenaje"],
+      "role": "Es un excelente cazador gracias a Espora (dormir con 100% de precisión) y Falsotortazo para dejar al objetivo a 1 PS. Su combinación de Sustituto con la habilidad Antídoto (llevando una Toxisfera) le da inmunidad a los cambios de estado y recuperación continua de vida, mientras que Puño Drenaje le permite mantenerse curado durante combates más largos." },
+    { "name": "Smeargle", "dex": 235, "emoji": "🎨", "nature": "Firme, 2x31 en Ataque y Velocidad", "ability": null, "item": null,
+      "moves": ["Espora", "Falsotortazo", "Anegar", "Teletransporte"],
+      "role": "El cazador por excelencia. Duerme con Espora y deja a 1 PS con Falsotortazo. Si te sale un Pokémon de tipo Fantasma, usas Anegar para cambiarlo a tipo Agua y poder pegarle con Falsotortazo sin problemas. Además, Teletransporte te lleva volando al Centro Pokémon más cercano cuando estás leveleando." },
+    { "name": "Bidoof", "dex": 399, "emoji": "🎨", "nature": "No importa", "ability": null, "item": null,
+      "moves": ["Golpe Roca", "Treparrocas", "Excavar", "Cabezazo"],
+      "role": "Es tu esclavo de MO por excelencia para terrenos terrestres y cuevas. Te permite abrirte paso en cualquier ruta usando Golpe Roca y Treparrocas, mientras que con Excavar puedes escapar al instante de las cuevas sin gastar Cuerda Huida. Además, Cabezazo te permite golpear árboles para encontrar Pokémon salvajes exclusivos." }
+  ],
+  "bagIntro": "Para ir súper fluido sin frenar tu ritmo de captura, lleva siempre a mano:",
+  "bag": [
+    { "item": "Señuelos", "emoji": "🎣", "text": "Ideales para forzar apariciones rápidas de especies raras o exclusivas de horarios específicos (como Pokémon nocturnos) sin tener que esperar a que cambie la hora del juego." },
+    { "item": "Repartir Experiencia", "text": "Para ir subiendo de nivel y evolucionando a tus capturas mientras sigues buscando otras." },
+    { "item": "Poké Ball", "text": "La Poké Ball normal, para la mayoría de las capturas." },
+    { "item": "Turno Ball", "text": "Para capturas que se alargan." },
+    { "item": "Veloz Ball", "text": "Son más caras, pero te ahorran muchísimo tiempo lanzándolas en el primer turno." }
+  ],
+  "tips": [
+    { "title": "No te estanques en un solo Pokémon", "text": "Si ves que uno no sale, sigue avanzando con la ruta y vuelve después para no perder tiempo." },
+    { "title": "Aprovecha la Cueva Cambiante", "text": "Es un excelente punto para farmear, ya que aparecen fenómenos y especies raras con buena frecuencia." },
+    { "title": "Usa Ditto para «desevolucionar»", "text": "Si atrapas directamente la evolución final de un Pokémon salvaje y te faltan sus etapas previas, críalo con un Ditto para obtener la preevolución y luego súbelo de nivel." },
+    { "title": "¡Ojo con la GTL!", "text": "Para que el registro cuente como tuyo (OT) en la Pokédex Nacional, nunca compres el Pokémon en el mercado para criarlo con Ditto; debes haberlo capturado tú mismo originalmente." },
+    { "title": "Captura todo lo que te falte al paso", "text": "Si estás buscando un objetivo específico y te cruzas con otro Pokémon que aún no tienes registrado (como un Chimecho o Chingling en el Monte Pírico), lánzale una Veloz Ball y asegúralo de una vez." }
+  ],
+  "dex": { "Ditto": 132, "Chimecho": 358, "Chingling": 433 }
+}

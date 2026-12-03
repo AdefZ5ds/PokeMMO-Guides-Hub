@@ -696,6 +696,33 @@
       "popularity": 950,
       "image": "evs",
       "goal": "breed"
+    },
+    {
+      "slug": "team-dex",
+      "title": "Team ideal para completar la Pokédex",
+      "description": "Equipo de 6 Pokémon (Starmie, Golurk, Serperior, Breloom, Smeargle y Bidoof) que cubre todas las MO, invoca hordas y captura sin ocarinas extra, con objetos recomendados y consejos para completar la Pokédex.",
+      "category": "farming",
+      "tags": [
+        "pokédex",
+        "dex",
+        "equipo",
+        "captura",
+        "hordas",
+        "starmie",
+        "golurk",
+        "serperior",
+        "breloom",
+        "smeargle",
+        "bidoof",
+        "mo"
+      ],
+      "lang": "es",
+      "sprite": 235,
+      "emoji": "📖",
+      "added": "2026-12-03",
+      "popularity": 955,
+      "image": "team-dex",
+      "goal": "farm"
     }
   ],
   "goals": [

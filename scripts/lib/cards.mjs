@@ -26,6 +26,7 @@ Object.assign(ITEM_ICON, {
   'Más PS': 'hp-up', 'Proteína': 'protein', 'Hierro': 'iron', 'Calcio': 'calcium', 'Zinc': 'zinc', 'Carburante': 'carbos',
   'Baya Grana': 'pomeg-berry', 'Baya Algama': 'kelpsy-berry', 'Baya Ispero': 'qualot-berry', 'Baya Meluce': 'hondew-berry',
   'Baya Uvav': 'grepa-berry', 'Baya Tamate': 'tamato-berry', 'Brazal Firme': 'macho-brace', 'Repartir Experiencia': 'exp-share',
+  'Banda Focus': 'focus-sash', 'Toxisfera': 'toxic-orb', 'Poké Ball': 'poke-ball', 'Turno Ball': 'timer-ball', 'Veloz Ball': 'quick-ball',
 });
 export const IMG_FALLBACK = "if(this.src.includes('cdn.jsdelivr.net')){this.src=this.src.replace('https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/','https://raw.githubusercontent.com/PokeAPI/sprites/master/')}else{this.remove()}";
 const one = (file, size) => `<img src="${file.startsWith('local:') ? `${LOCAL_ITEM}${file.slice(6)}` : `${ITEM_SPRITE}${file}`}.png" alt="" width="32" height="32" loading="lazy" decoding="async" class="inline ${size} shrink-0 object-contain [image-rendering:pixelated]" data-own-error onerror="${IMG_FALLBACK}" />`;

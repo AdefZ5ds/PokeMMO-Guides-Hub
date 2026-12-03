@@ -94,3 +94,8 @@
 - Tabla de vitaminas y bayas con sprite del objeto y luego el nombre; cada spot es una tarjeta con captura del PDF y fila de sprites de los Pokémon que aparecen (con etiqueta «según estación» donde el PDF lo indica).
 - Imágenes extraídas del PDF en `public/img/evs/`, banner y portada desde la ilustración de estaciones del PDF.
 - Créditos: solo el título del documento (sin autor); pendiente que el usuario aporte autor/enlace.
+
+## Ronda 12 · Nueva guía «Team ideal para completar la Pokédex»
+- Guía `team-dex` (objetivo Farmeo): equipo de 6 con tarjetas (sprite, naturaleza/IVs, habilidad, objeto con icono, movimientos y función), mochila con iconos de objetos, 5 consejos con sprites en línea y recursos (guía web y vídeo). Una sola página con secciones e índice lateral.
+- Correcciones de nombres respecto al PDF: «Treparocas»→Treparrocas, «Teletransportación»→Teletransporte (WikiDex). «Toxisfera» y «Puño Drenaje» son la variante de España (Hispanoamérica: Toxiesfera / Puño Drenador).
+- Créditos con el enlace al vídeo original proporcionado por el usuario.
