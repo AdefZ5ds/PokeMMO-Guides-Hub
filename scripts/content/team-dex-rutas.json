@@ -1,0 +1,1379 @@
+{
+ "regions": [
+  {
+   "id": "kanto",
+   "name": "Kanto",
+   "routes": [
+    {
+     "place": "Ruta 24",
+     "mons": [
+      {
+       "name": "Caterpie",
+       "dex": 10,
+       "type": "pc_hierba"
+      },
+      {
+       "name": "Weedle",
+       "dex": 13,
+       "type": "pc_hierba"
+      },
+      {
+       "name": "Pidgey",
+       "dex": 16,
+       "type": "pc_hierba"
+      },
+      {
+       "name": "Oddish",
+       "dex": 43,
+       "type": "pc_hierba"
+      },
+      {
+       "name": "Psyduck",
+       "dex": 54,
+       "type": "pc_hierba"
+      },
+      {
+       "name": "Poliwag",
+       "dex": 60,
+       "type": "buena"
+      },
+      {
+       "name": "Abra",
+       "dex": 63,
+       "type": "pc_hierba"
+      },
+      {
+       "name": "Bellsprout",
+       "dex": 69,
+       "type": "pc_hierba"
+      },
+      {
+       "name": "Tentacool",
+       "dex": 72,
+       "type": "mc_agua"
+      },
+      {
+       "name": "Krabby",
+       "dex": 98,
+       "type": "buena"
+      },
+      {
+       "name": "Goldeen",
+       "dex": 118,
+       "type": "mc_agua"
+      },
+      {
+       "name": "Magikarp",
+       "dex": 129,
+       "type": "mc_agua"
+      },
+      {
+       "name": "Squirtle",
+       "dex": 7,
+       "type": "senuelo"
+      }
+     ]
+    },
+    {
+     "place": "Ruta 5",
+     "mons": [
+      {
+       "name": "Ivysaur",
+       "dex": 2,
+       "type": "senuelo"
+      },
+      {
+       "name": "Rattata",
+       "dex": 19,
+       "type": "pc_hierba"
+      }
+     ]
+    },
+    {
+     "place": "Ruta 3",
+     "mons": [
+      {
+       "name": "Charmander",
+       "dex": 4,
+       "type": "senuelo"
+      },
+      {
+       "name": "Ekans",
+       "dex": 23,
+       "type": "pc_hierba"
+      },
+      {
+       "name": "Sandshrew",
+       "dex": 27,
+       "type": "pc_hierba"
+      },
+      {
+       "name": "Nidoran♀",
+       "dex": 29,
+       "type": "pc_hierba"
+      },
+      {
+       "name": "Nidoran♂",
+       "dex": 32,
+       "type": "pc_hierba"
+      },
+      {
+       "name": "Mankey",
+       "dex": 56,
+       "type": "pc_hierba"
+      },
+      {
+       "name": "Jigglypuff",
+       "dex": 39,
+       "type": "raro"
+      }
+     ]
+    },
+    {
+     "place": "Ruta 13",
+     "mons": [
+      {
+       "name": "Venonat",
+       "dex": 48,
+       "type": "pc_hierba"
+      },
+      {
+       "name": "Quagsire",
+       "dex": 195,
+       "type": "pc_agua"
+      },
+      {
+       "name": "Ditto",
+       "dex": 132,
+       "type": "raro"
+      },
+      {
+       "name": "Farfetch'd",
+       "dex": 83,
+       "type": "raro"
+      },
+      {
+       "name": "Qwilfish",
+       "dex": 211,
+       "type": "super"
+      }
+     ]
+    },
+    {
+     "place": "Entrada al Cañón",
+     "mons": [
+      {
+       "name": "Spearow",
+       "dex": 21,
+       "type": "pc_hierba"
+      },
+      {
+       "name": "Meowth",
+       "dex": 52,
+       "type": "c_hierba"
+      },
+      {
+       "name": "Kangaskhan",
+       "dex": 115,
+       "type": "senuelo"
+      },
+      {
+       "name": "Phanpy",
+       "dex": 231,
+       "type": "pc_hierba"
+      }
+     ]
+    },
+    {
+     "place": "Ruta 21",
+     "mons": [
+      {
+       "name": "Rattata",
+       "dex": 19,
+       "type": "pc_hierba"
+      },
+      {
+       "name": "Shellder",
+       "dex": 90,
+       "type": "super"
+      },
+      {
+       "name": "Tangela",
+       "dex": 114,
+       "type": "mc_hierba"
+      },
+      {
+       "name": "Horsea",
+       "dex": 116,
+       "type": "vieja"
+      },
+      {
+       "name": "Staryu",
+       "dex": 120,
+       "type": "super"
+      },
+      {
+       "name": "Mr. Mime",
+       "dex": 122,
+       "type": "raro"
+      }
+     ]
+    },
+    {
+     "place": "Cueva Glaciada",
+     "mons": [
+      {
+       "name": "Zubat",
+       "dex": 41,
+       "type": "pc_hierba"
+      },
+      {
+       "name": "Slowpoke",
+       "dex": 79,
+       "type": "c_hierba"
+      },
+      {
+       "name": "Seel",
+       "dex": 86,
+       "type": "c_hierba"
+      },
+      {
+       "name": "Lapras",
+       "dex": 131,
+       "type": "raro"
+      },
+      {
+       "name": "Swinub",
+       "dex": 220,
+       "type": "pc_agua"
+      },
+      {
+       "name": "Delibird",
+       "dex": 225,
+       "type": "raro"
+      }
+     ]
+    },
+    {
+     "place": "Ruta 17",
+     "mons": [
+      {
+       "name": "Doduo",
+       "dex": 84,
+       "type": "pc_hierba"
+      },
+      {
+       "name": "Grimer",
+       "dex": 88,
+       "type": "mc_hierba"
+      },
+      {
+       "name": "Slugma",
+       "dex": 218,
+       "type": "pc_hierba"
+      },
+      {
+       "name": "Eevee",
+       "dex": 133,
+       "type": "raro"
+      }
+     ]
+    },
+    {
+     "place": "Cueva Celeste",
+     "mons": [
+      {
+       "name": "Parasect",
+       "dex": 47,
+       "type": "pc_hierba"
+      },
+      {
+       "name": "Snorlax",
+       "dex": 143,
+       "type": "raro"
+      },
+      {
+       "name": "Graveler",
+       "dex": 75,
+       "type": "mc_hierba"
+      },
+      {
+       "name": "Magneton",
+       "dex": 82,
+       "type": "pc_hierba"
+      },
+      {
+       "name": "Electrode",
+       "dex": 101,
+       "type": "raro"
+      },
+      {
+       "name": "Lickitung",
+       "dex": 108,
+       "type": "horda"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "johto",
+   "name": "Johto",
+   "routes": [
+    {
+     "place": "Ruta 48",
+     "mons": [
+      {
+       "name": "Bayleef",
+       "dex": 153,
+       "type": "senuelo"
+      },
+      {
+       "name": "Hoppip",
+       "dex": 187,
+       "type": "pc_hierba"
+      },
+      {
+       "name": "Vulpix",
+       "dex": 37,
+       "type": "c_hierba"
+      },
+      {
+       "name": "Growlithe",
+       "dex": 58,
+       "type": "c_hierba"
+      },
+      {
+       "name": "Girafarig",
+       "dex": 203,
+       "type": "raro"
+      }
+     ]
+    },
+    {
+     "place": "Ruta 45",
+     "mons": [
+      {
+       "name": "Quilava",
+       "dex": 156,
+       "type": "senuelo"
+      },
+      {
+       "name": "Teddiursa",
+       "dex": 216,
+       "type": "pc_hierba"
+      },
+      {
+       "name": "Murkrow",
+       "dex": 198,
+       "type": "c_hierba"
+      },
+      {
+       "name": "Sneasel",
+       "dex": 215,
+       "type": "pc_hierba"
+      },
+      {
+       "name": "Dratini",
+       "dex": 147,
+       "type": "super"
+      }
+     ]
+    },
+    {
+     "place": "Ruta 32",
+     "mons": [
+      {
+       "name": "Totodile",
+       "dex": 158,
+       "type": "senuelo"
+      },
+      {
+       "name": "Mareep",
+       "dex": 179,
+       "type": "c_hierba"
+      },
+      {
+       "name": "Qwilfish",
+       "dex": 211,
+       "type": "super"
+      }
+     ]
+    },
+    {
+     "place": "Ruta 35",
+     "mons": [
+      {
+       "name": "Hoothoot",
+       "dex": 163,
+       "type": "mc_hierba"
+      },
+      {
+       "name": "Natu",
+       "dex": 177,
+       "type": "mc_hierba"
+      },
+      {
+       "name": "Poliwag",
+       "dex": 60,
+       "type": "super"
+      },
+      {
+       "name": "Drowzee",
+       "dex": 96,
+       "type": "pc_hierba"
+      },
+      {
+       "name": "Pineco",
+       "dex": 204,
+       "type": "pc_hierba"
+      },
+      {
+       "name": "Nidoran♂",
+       "dex": 32,
+       "type": "pc_hierba"
+      },
+      {
+       "name": "Nidoran♀",
+       "dex": 29,
+       "type": "pc_hierba"
+      },
+      {
+       "name": "Yanma",
+       "dex": 193,
+       "type": "raro"
+      },
+      {
+       "name": "Mankey",
+       "dex": 56,
+       "type": "mc_hierba"
+      }
+     ]
+    },
+    {
+     "place": "Ruta 26",
+     "mons": [
+      {
+       "name": "Sandslash",
+       "dex": 28,
+       "type": "c_hierba"
+      },
+      {
+       "name": "Arbok",
+       "dex": 24,
+       "type": "raro"
+      },
+      {
+       "name": "Heracross",
+       "dex": 214,
+       "type": "pc_hierba"
+      },
+      {
+       "name": "Chinchou",
+       "dex": 170,
+       "type": "super"
+      },
+      {
+       "name": "Ponyta",
+       "dex": 77,
+       "type": "c_hierba"
+      },
+      {
+       "name": "Murkrow",
+       "dex": 198,
+       "type": "c_hierba"
+      },
+      {
+       "name": "Houndoom",
+       "dex": 229,
+       "type": "senuelo"
+      }
+     ]
+    },
+    {
+     "place": "Ruta 34",
+     "mons": [
+      {
+       "name": "Togepi",
+       "dex": 175,
+       "type": "senuelo"
+      },
+      {
+       "name": "Snubbull",
+       "dex": 209,
+       "type": "horda"
+      },
+      {
+       "name": "Corsola",
+       "dex": 222,
+       "type": "super"
+      }
+     ]
+    },
+    {
+     "place": "Camino Helado",
+     "mons": [
+      {
+       "name": "Jynx",
+       "dex": 124,
+       "type": "pc_hierba"
+      },
+      {
+       "name": "Delibird",
+       "dex": 225,
+       "type": "c_hierba"
+      },
+      {
+       "name": "Swinub",
+       "dex": 220,
+       "type": "mc_hierba"
+      }
+     ]
+    },
+    {
+     "place": "Ruta 47",
+     "mons": [
+      {
+       "name": "Ariados",
+       "dex": 168,
+       "type": "mc_gc"
+      },
+      {
+       "name": "Miltank",
+       "dex": 241,
+       "type": "horda"
+      },
+      {
+       "name": "Skarmory",
+       "dex": 227,
+       "type": "mc_gc"
+      },
+      {
+       "name": "Chansey",
+       "dex": 113,
+       "type": "senuelo"
+      },
+      {
+       "name": "Luvdisc",
+       "dex": 370,
+       "type": "super"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hoenn",
+   "name": "Hoenn",
+   "routes": [
+    {
+     "place": "Ruta 114",
+     "mons": [
+      {
+       "name": "Combusken",
+       "dex": 256,
+       "type": "senuelo"
+      },
+      {
+       "name": "Marill",
+       "dex": 183,
+       "type": "horda"
+      },
+      {
+       "name": "Seviper",
+       "dex": 336,
+       "type": "horda"
+      },
+      {
+       "name": "Zangoose",
+       "dex": 335,
+       "type": "horda"
+      },
+      {
+       "name": "Geodude",
+       "dex": 74,
+       "type": "rocas"
+      },
+      {
+       "name": "Seedot",
+       "dex": 273,
+       "type": "pc_hierba"
+      },
+      {
+       "name": "Swablu",
+       "dex": 333,
+       "type": "mc_hierba"
+      }
+     ]
+    },
+    {
+     "place": "Ruta 111",
+     "mons": [
+      {
+       "name": "Lotad",
+       "dex": 270,
+       "type": "pc_hierba"
+      },
+      {
+       "name": "Surskit",
+       "dex": 283,
+       "type": "horda"
+      },
+      {
+       "name": "Marill",
+       "dex": 183,
+       "type": "mc_agua"
+      },
+      {
+       "name": "Trapinch",
+       "dex": 328,
+       "type": "c_hierba"
+      },
+      {
+       "name": "Cacnea",
+       "dex": 331,
+       "type": "mc_hierba"
+      },
+      {
+       "name": "Barboach",
+       "dex": 339,
+       "type": "super"
+      },
+      {
+       "name": "Baltoy",
+       "dex": 343,
+       "type": "c_hierba"
+      }
+     ]
+    },
+    {
+     "place": "Bosque Petalia",
+     "mons": [
+      {
+       "name": "Treecko",
+       "dex": 252,
+       "type": "senuelo"
+      },
+      {
+       "name": "Poochyena",
+       "dex": 261,
+       "type": "mc_hierba"
+      },
+      {
+       "name": "Zigzagoon",
+       "dex": 263,
+       "type": "mc_hierba"
+      },
+      {
+       "name": "Wurmple",
+       "dex": 265,
+       "type": "c_hierba"
+      },
+      {
+       "name": "Shroomish",
+       "dex": 285,
+       "type": "pc_hierba"
+      },
+      {
+       "name": "Slakoth",
+       "dex": 287,
+       "type": "raro"
+      }
+     ]
+    },
+    {
+     "place": "Ruta 119",
+     "mons": [
+      {
+       "name": "Wingull",
+       "dex": 278,
+       "type": "mc_agua"
+      },
+      {
+       "name": "Carvanha",
+       "dex": 318,
+       "type": "buena"
+      },
+      {
+       "name": "Feebas",
+       "dex": 349,
+       "type": "super"
+      },
+      {
+       "name": "Tropius",
+       "dex": 357,
+       "type": "pc_hierba"
+      }
+     ]
+    },
+    {
+     "place": "Zona Safari",
+     "mons": [
+      {
+       "name": "Castform",
+       "dex": 351,
+       "type": "raro"
+      }
+     ]
+    },
+    {
+     "place": "Ruta 120",
+     "mons": [
+      {
+       "name": "Seedot",
+       "dex": 273,
+       "type": "raro"
+      },
+      {
+       "name": "Marshtomp",
+       "dex": 259,
+       "type": "senuelo"
+      },
+      {
+       "name": "Kecleon",
+       "dex": 352,
+       "type": "raro"
+      },
+      {
+       "name": "Absol",
+       "dex": 359,
+       "type": "raro"
+      }
+     ]
+    },
+    {
+     "place": "Cueva Cardumen",
+     "mons": [
+      {
+       "name": "Wailmer",
+       "dex": 320,
+       "type": "super"
+      },
+      {
+       "name": "Snorunt",
+       "dex": 361,
+       "type": "horda"
+      },
+      {
+       "name": "Spheal",
+       "dex": 363,
+       "type": "c_cueva"
+      }
+     ]
+    },
+    {
+     "place": "Bajo el Agua",
+     "mons": [
+      {
+       "name": "Clamperl",
+       "dex": 366,
+       "type": "mc_agua"
+      },
+      {
+       "name": "Relicanth",
+       "dex": 369,
+       "type": "raro"
+      }
+     ]
+    },
+    {
+     "place": "Cascada Meteoro",
+     "mons": [
+      {
+       "name": "Lunatone",
+       "dex": 337,
+       "type": "horda"
+      },
+      {
+       "name": "Solrock",
+       "dex": 338,
+       "type": "horda"
+      },
+      {
+       "name": "Bagon",
+       "dex": 371,
+       "type": "raro"
+      },
+      {
+       "name": "Beldum",
+       "dex": 374,
+       "type": "raro"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sinnoh",
+   "name": "Sinnoh",
+   "routes": [
+    {
+     "place": "Ruta 211",
+     "mons": [
+      {
+       "name": "Chimchar",
+       "dex": 390,
+       "type": "senuelo"
+      },
+      {
+       "name": "Machop",
+       "dex": 66,
+       "type": "pc_hierba"
+      },
+      {
+       "name": "Meditite",
+       "dex": 307,
+       "type": "horda"
+      },
+      {
+       "name": "Nosepass",
+       "dex": 299,
+       "type": "rocas"
+      }
+     ]
+    },
+    {
+     "place": "Lago Agudeza",
+     "mons": [
+      {
+       "name": "Prinplup",
+       "dex": 394,
+       "type": "senuelo"
+      },
+      {
+       "name": "Snover",
+       "dex": 459,
+       "type": "horda"
+      }
+     ]
+    },
+    {
+     "place": "Valle Eólico",
+     "mons": [
+      {
+       "name": "Bidoof",
+       "dex": 399,
+       "type": "pc_hierba"
+      },
+      {
+       "name": "Shinx",
+       "dex": 403,
+       "type": "c_hierba"
+      },
+      {
+       "name": "Pachirisu",
+       "dex": 417,
+       "type": "horda"
+      },
+      {
+       "name": "Buizel",
+       "dex": 418,
+       "type": "c_hierba"
+      },
+      {
+       "name": "Shellos",
+       "dex": 422,
+       "type": "mc_hierba"
+      },
+      {
+       "name": "Drifloon",
+       "dex": 425,
+       "type": "pc_hierba"
+      },
+      {
+       "name": "Finneon",
+       "dex": 456,
+       "type": "buena"
+      },
+      {
+       "name": "Elekid",
+       "dex": 239,
+       "type": "senuelo"
+      }
+     ]
+    },
+    {
+     "place": "Cueva Retorno",
+     "mons": [
+      {
+       "name": "Chimecho",
+       "dex": 358,
+       "type": "raro"
+      },
+      {
+       "name": "Bronzor",
+       "dex": 436,
+       "type": "raro"
+      },
+      {
+       "name": "Gastly",
+       "dex": 92,
+       "type": "c_cueva"
+      },
+      {
+       "name": "Duskull",
+       "dex": 355,
+       "type": "raro"
+      },
+      {
+       "name": "Spiritomb",
+       "dex": 442,
+       "type": "rocas"
+      }
+     ]
+    },
+    {
+     "place": "Gran Pantano",
+     "mons": [
+      {
+       "name": "Carnivine",
+       "dex": 455,
+       "type": "raro"
+      },
+      {
+       "name": "Skorupi",
+       "dex": 451,
+       "type": "raro"
+      }
+     ]
+    },
+    {
+     "place": "Ruta 212",
+     "mons": [
+      {
+       "name": "Starly",
+       "dex": 396,
+       "type": "pc_hierba"
+      },
+      {
+       "name": "Kricketune",
+       "dex": 402,
+       "type": "c_hierba"
+      },
+      {
+       "name": "Budew",
+       "dex": 406,
+       "type": "pc_hierba"
+      },
+      {
+       "name": "Croagunk",
+       "dex": 453,
+       "type": "raro"
+      },
+      {
+       "name": "Remoraid",
+       "dex": 223,
+       "type": "pc_hierba"
+      },
+      {
+       "name": "Kirlia",
+       "dex": 281,
+       "type": "pc_hierba"
+      },
+      {
+       "name": "Grotle",
+       "dex": 388,
+       "type": "senuelo"
+      }
+     ]
+    },
+    {
+     "place": "Vieja Mansión",
+     "mons": [
+      {
+       "name": "Rotom",
+       "dex": 479,
+       "type": "raro"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "teselia",
+   "name": "Teselia",
+   "routes": [
+    {
+     "place": "Bosque Perdidos",
+     "mons": [
+      {
+       "name": "Servine",
+       "dex": 496,
+       "type": "senuelo"
+      },
+      {
+       "name": "Pansage",
+       "dex": 511,
+       "type": "raro"
+      },
+      {
+       "name": "Pansear",
+       "dex": 513,
+       "type": "raro"
+      },
+      {
+       "name": "Panpour",
+       "dex": 515,
+       "type": "raro"
+      },
+      {
+       "name": "Tranquill",
+       "dex": 520,
+       "type": "pc_hierba"
+      },
+      {
+       "name": "Swadloon",
+       "dex": 541,
+       "type": "c_hierba"
+      },
+      {
+       "name": "Venipede",
+       "dex": 543,
+       "type": "mc_hierba"
+      },
+      {
+       "name": "Cottonee",
+       "dex": 546,
+       "type": "pc_hierba"
+      },
+      {
+       "name": "Petilil",
+       "dex": 548,
+       "type": "pc_hierba"
+      },
+      {
+       "name": "Basculin",
+       "dex": 550,
+       "type": "mc_hierba"
+      },
+      {
+       "name": "Zorua",
+       "dex": 570,
+       "type": "horda"
+      }
+     ]
+    },
+    {
+     "place": "Ruta 3",
+     "mons": [
+      {
+       "name": "Tepig",
+       "dex": 498,
+       "type": "senuelo"
+      },
+      {
+       "name": "Patrat",
+       "dex": 504,
+       "type": "c_hierba"
+      },
+      {
+       "name": "Lillipup",
+       "dex": 506,
+       "type": "pc_hierba"
+      },
+      {
+       "name": "Purrloin",
+       "dex": 509,
+       "type": "c_hierba"
+      },
+      {
+       "name": "Blitzle",
+       "dex": 522,
+       "type": "c_hierba"
+      }
+     ]
+    },
+    {
+     "place": "Ruta 18",
+     "mons": [
+      {
+       "name": "Dewott",
+       "dex": 502,
+       "type": "senuelo"
+      },
+      {
+       "name": "Throh",
+       "dex": 538,
+       "type": "pc_hierba"
+      },
+      {
+       "name": "Sawk",
+       "dex": 539,
+       "type": "pc_hierba"
+      },
+      {
+       "name": "Scraggy",
+       "dex": 559,
+       "type": "horda"
+      },
+      {
+       "name": "Frillish",
+       "dex": 592,
+       "type": "horda"
+      }
+     ]
+    },
+    {
+     "place": "Zona Desierto",
+     "mons": [
+      {
+       "name": "Sandile",
+       "dex": 551,
+       "type": "mc_hierba"
+      },
+      {
+       "name": "Darumaka",
+       "dex": 554,
+       "type": "mc_hierba"
+      },
+      {
+       "name": "Maractus",
+       "dex": 556,
+       "type": "pc_hierba"
+      },
+      {
+       "name": "Dwebble",
+       "dex": 557,
+       "type": "pc_hierba"
+      },
+      {
+       "name": "Sigilyph",
+       "dex": 561,
+       "type": "horda"
+      },
+      {
+       "name": "Larvitar",
+       "dex": 246,
+       "type": "senuelo"
+      }
+     ]
+    },
+    {
+     "place": "Cueva Electrorroca",
+     "mons": [
+      {
+       "name": "Roggenrola",
+       "dex": 524,
+       "type": "rocas"
+      },
+      {
+       "name": "Joltik",
+       "dex": 595,
+       "type": "mc_cueva"
+      },
+      {
+       "name": "Ferroseed",
+       "dex": 597,
+       "type": "horda"
+      },
+      {
+       "name": "Klink",
+       "dex": 599,
+       "type": "c_cueva"
+      },
+      {
+       "name": "Tynamo",
+       "dex": 602,
+       "type": "raro"
+      }
+     ]
+    },
+    {
+     "place": "Monte Tuerca",
+     "mons": [
+      {
+       "name": "Woobat",
+       "dex": 527,
+       "type": "pc_hierba"
+      },
+      {
+       "name": "Gurdurr",
+       "dex": 533,
+       "type": "mc_cueva"
+      },
+      {
+       "name": "Cubchoo",
+       "dex": 613,
+       "type": "horda"
+      },
+      {
+       "name": "Cryogonal",
+       "dex": 615,
+       "type": "raro"
+      }
+     ]
+    },
+    {
+     "place": "Ruta 11",
+     "mons": [
+      {
+       "name": "Amoongus",
+       "dex": 591,
+       "type": "horda"
+      },
+      {
+       "name": "Pawniard",
+       "dex": 624,
+       "type": "raro"
+      },
+      {
+       "name": "Braviary",
+       "dex": 628,
+       "type": "oscura"
+      },
+      {
+       "name": "Mandibuzz",
+       "dex": 630,
+       "type": "oscura"
+      },
+      {
+       "name": "Zangoose",
+       "dex": 335,
+       "type": "pc_hierba"
+      },
+      {
+       "name": "Seviper",
+       "dex": 336,
+       "type": "pc_hierba"
+      },
+      {
+       "name": "Gligar",
+       "dex": 207,
+       "type": "horda"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "legend": [
+  {
+   "key": "mc_agua",
+   "label": "Muy común · Agua",
+   "color": "#83CCEB",
+   "fill": false
+  },
+  {
+   "key": "c_agua",
+   "label": "Común · Agua",
+   "color": "#4D93D9",
+   "fill": false
+  },
+  {
+   "key": "pc_agua",
+   "label": "Poco común · Agua",
+   "color": "#0070C0",
+   "fill": false
+  },
+  {
+   "key": "mc_hierba",
+   "label": "Muy común · Hierba",
+   "color": "#92D050",
+   "fill": false
+  },
+  {
+   "key": "c_hierba",
+   "label": "Común · Hierba",
+   "color": "#00B050",
+   "fill": false
+  },
+  {
+   "key": "pc_hierba",
+   "label": "Poco común · Hierba",
+   "color": "#196B24",
+   "fill": false
+  },
+  {
+   "key": "mc_cueva",
+   "label": "Muy común · Cueva",
+   "color": "#FF9966",
+   "fill": false
+  },
+  {
+   "key": "c_cueva",
+   "label": "Común · Cueva",
+   "color": "#FF5050",
+   "fill": false
+  },
+  {
+   "key": "pc_cueva",
+   "label": "Poco común · Cueva",
+   "color": "#A50021",
+   "fill": false
+  },
+  {
+   "key": "mc_gc",
+   "label": "Muy común · Golpe Cabeza",
+   "color": "#CCCC00",
+   "fill": false
+  },
+  {
+   "key": "c_gc",
+   "label": "Común · Golpe Cabeza",
+   "color": "#CC9900",
+   "fill": false
+  },
+  {
+   "key": "pc_gc",
+   "label": "Poco común · Golpe Cabeza",
+   "color": "#663300",
+   "fill": false
+  },
+  {
+   "key": "rocas",
+   "label": "Rocas",
+   "color": "#CC9900",
+   "fill": false
+  },
+  {
+   "key": "raro",
+   "label": "Raro",
+   "color": "#A02B93",
+   "fill": false
+  },
+  {
+   "key": "senuelo",
+   "label": "Señuelo",
+   "color": "#FFC000",
+   "fill": false
+  },
+  {
+   "key": "horda",
+   "label": "Horda",
+   "color": "#00B050",
+   "fill": true
+  },
+  {
+   "key": "oscura",
+   "label": "Hierba Oscura",
+   "color": "#C1F0C8",
+   "fill": true
+  },
+  {
+   "key": "vieja",
+   "label": "Caña Vieja",
+   "color": "#83CCEB",
+   "fill": true
+  },
+  {
+   "key": "buena",
+   "label": "Caña Buena",
+   "color": "#4D93D9",
+   "fill": true
+  },
+  {
+   "key": "super",
+   "label": "Supercaña",
+   "color": "#074F69",
+   "fill": true
+  }
+ ],
+ "intro": [
+  "Hola a todos. Esta hoja se hizo con la intención de que la tarea de completar la Pokédex en PokeMMO sea un poco más corta y amena. Ten en cuenta lo siguiente:",
+  "¿Qué pasa con los Fenómenos? Lo ideal es capturarlos durante la travesía, mientras completas el resto de la Pokédex.",
+  "Esta guía busca abarcar la mayor cantidad de Pokémon en las rutas donde salen los más raros. Así cubres muchas especies en una sola ruta, y el resto de Pokémon (los muy comunes) serán pan comido para buscar como últimos, ¡y te ahorrarás muchísimo tiempo!"
+ ],
+ "sheetUrl": "https://docs.google.com/spreadsheets/d/1ejqzbRk-vKVWPefCcg503pSRXw-kmCOUegDAEj36ABE/edit?usp=sharing",
+ "channelUrl": "https://www.youtube.com/@megabladers_oficial/",
+ "legendNote": "El color de cada Pokémon indica cómo se encuentra. En la hoja original, «Rocas» y «Común · Golpe Cabeza» comparten el mismo color; aquí los Pokémon con ese color figuran como «Rocas»."
+}

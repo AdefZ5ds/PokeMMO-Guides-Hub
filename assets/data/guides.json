@@ -700,7 +700,7 @@
     {
       "slug": "team-dex",
       "title": "Team ideal para completar la Pokédex",
-      "description": "Equipo de 6 Pokémon (Starmie, Golurk, Serperior, Breloom, Smeargle y Bidoof) que cubre todas las MO, invoca hordas y captura sin ocarinas extra, con objetos recomendados y consejos para completar la Pokédex.",
+      "description": "Equipo de 6 Pokémon (Starmie, Golurk, Serperior, Breloom, Smeargle y Bidoof) que cubre todas las MO, invoca hordas y captura sin ocarinas extra, más la ruta por región (Kanto, Johto, Hoenn, Sinnoh y Teselia) con los Pokémon raros de cada ruta y cómo encontrarlos.",
       "category": "farming",
       "tags": [
         "pokédex",
@@ -714,7 +714,14 @@
         "breloom",
         "smeargle",
         "bidoof",
-        "mo"
+        "mo",
+        "rutas",
+        "kanto",
+        "johto",
+        "hoenn",
+        "sinnoh",
+        "teselia",
+        "megabladers"
       ],
       "lang": "es",
       "sprite": 235,

@@ -99,3 +99,9 @@
 - Guía `team-dex` (objetivo Farmeo): equipo de 6 con tarjetas (sprite, naturaleza/IVs, habilidad, objeto con icono, movimientos y función), mochila con iconos de objetos, 5 consejos con sprites en línea y recursos (guía web y vídeo). Una sola página con secciones e índice lateral.
 - Correcciones de nombres respecto al PDF: «Treparocas»→Treparrocas, «Teletransportación»→Teletransporte (WikiDex). «Toxisfera» y «Puño Drenaje» son la variante de España (Hispanoamérica: Toxiesfera / Puño Drenador).
 - Créditos con el enlace al vídeo original proporcionado por el usuario.
+
+## Ronda 13 · «Team ideal para completar la Pokédex»: ruta por región
+- La guía `team-dex` pasa a pestañas laterales: Equipo | Ruta por región | Recursos; dentro de «Ruta por región», subpestañas Kanto, Johto, Hoenn, Sinnoh y Teselia (40 rutas, 203 Pokémon de la hoja de MegaBladers).
+- Cada Pokémon con sprite arriba, nombre y etiqueta de tipo de encuentro (punto del color de la hoja + texto); leyenda al inicio. Datos en `scripts/content/team-dex-rutas.json`.
+- Erratas corregidas: Weddle→Weedle, Ratatta→Rattata, Swinumb→Swinub, Fineon→Finneon, Petilill→Petilil, Snubull→Snubbull, Farfetch→Farfetch'd, Nidoran→♀/♂, Valle Eolico→Valle Eólico.
+- Créditos: MegaBladers (enlace al canal) y botón a la hoja original.
