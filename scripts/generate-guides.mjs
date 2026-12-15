@@ -87,6 +87,7 @@ function page(g) {
         <img src="/assets/img/logo.svg" alt="" width="28" height="28" />
         <span class="hidden sm:inline">PokeMMO Guides Hub</span>
       </a>
+      <a class="text-sm font-semibold hover:text-accent-text" href="../pokedex.html" data-i18n="nav.pokedex">Pokédex</a>
       <form role="search" action="../index.html" method="get" class="ml-auto hidden max-w-xs flex-1 md:block">
         <label for="nav-search" class="sr-only" data-i18n="a11y.search">Buscar guías</label>
         <div class="relative">

@@ -84,6 +84,12 @@ if (document.getElementById('hub')) {
   startHub();
 }
 
+// --- Pokédex ---
+if (document.getElementById('pokedex-app')) {
+  const { startPokedex } = await import('./pokedex.js');
+  startPokedex();
+}
+
 // --- Guías con galería de situaciones (p. ej. RED) ---
 const guideMods = [
   document.getElementById('gallery-data') && import('./gallery.js').then(sweep),

@@ -37,6 +37,7 @@
         </a>
         <ul class="ml-2 hidden items-center gap-4 text-sm font-medium lg:flex">
           <li><a class="hover:text-accent-text" href="#galeria" data-i18n="nav.gallery">Lista de Guías</a></li>
+          <li><a class="hover:text-accent-text" href="./pokedex.html" data-i18n="nav.pokedex">Pokédex</a></li>
         </ul>
 
         <form role="search" class="ml-auto hidden max-w-xs flex-1 md:block" @submit.prevent="goToResults()">
@@ -72,6 +73,7 @@
       <div id="mobile-menu" x-show="menuOpen" x-cloak x-transition.opacity.duration.150ms class="max-h-[calc(100svh-3.5rem)] overflow-y-auto border-t border-line bg-bg lg:hidden">
         <div class="mx-auto flex max-w-6xl flex-col gap-5 px-4 py-4">
           <a href="#galeria" class="btn-primary w-full justify-center" @click="menuOpen = false"><span aria-hidden="true">📚</span> <span data-i18n="nav.gallery">Lista de Guías</span></a>
+          <a href="./pokedex.html" class="btn-ghost w-full justify-center"><span aria-hidden="true">📖</span> <span data-i18n="nav.pokedex">Pokédex</span></a>
 
           <form role="search" class="md:hidden" @submit.prevent="goToResults()">
             <label for="menu-search" class="sr-only" data-i18n="a11y.search">Buscar guías</label>

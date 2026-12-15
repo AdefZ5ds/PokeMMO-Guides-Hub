@@ -105,3 +105,13 @@
 - Cada Pokémon con sprite arriba, nombre y etiqueta de tipo de encuentro (punto del color de la hoja + texto); leyenda al inicio. Datos en `scripts/content/team-dex-rutas.json`.
 - Erratas corregidas: Weddle→Weedle, Ratatta→Rattata, Swinumb→Swinub, Fineon→Finneon, Petilill→Petilil, Snubull→Snubbull, Farfetch→Farfetch'd, Nidoran→♀/♂, Valle Eolico→Valle Eólico.
 - Créditos: MegaBladers (enlace al canal) y botón a la hoja original.
+
+## Ronda 14 · Pokédex (v21)
+- Nueva página `pokedex.html` con enlace fijo «Pokédex» en la cabecera (portada, guías y la propia página).
+- 649 Pokémon con pestañas Nacional / Kanto / Johto / Hoenn / Sinnoh / Teselia (por generación) y vista cuadrícula o lista.
+- Por Pokémon: check «Visto» y «Capturado» independientes, check «Shiny conseguido» y contador libre de formas; totales de la lista y de la pestaña.
+- Búsqueda por número o nombre y filtros por tipo, estado, formas, shiny y datos de captura.
+- Listas de marcado en `localStorage` (clave `pmmo-dex-v1`): crear vacía o copiando la actual, cambiar entre ellas, renombrar y borrar con confirmación. Nunca se sobrescribe otra lista.
+- Ficha en ventana: lo primero es «Mejor lugar de captura» (mayor tasa entre los lugares registrados; hordas solo si no hay otro método; desempate: todo el año, menor nivel), luego otros lugares, tipos y debilidades (tabla de 5.ª gen., sin habilidades), stats, habilidades, grupo huevo, género y evolución.
+- Datos: nº, nombre y tipos de los 649 leídos de la Pokédex de PikaMMO; ficha completa (stats, habilidades, lugares) solo para los Pokémon ya recolectados (ver `scripts/content/pokedex-pikammo-raw.json`). El resto muestra «Sin dato fiable». Regenerar con `node scripts/build-pokedex-data.mjs`.
+- Pendiente/avisos: nombres solo en inglés (es/zh sin verificar); algunos lugares conservan el nombre en francés de PikaMMO; tablas muy grandes (p. ej. Zubat, Geodude) solo se leyeron como extracto o no se leyeron.

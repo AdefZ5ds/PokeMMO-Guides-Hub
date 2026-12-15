@@ -16,7 +16,7 @@ export default defineConfig({
   base: '/PokeMMO-Guides-Hub/',
   build: {
     rollupOptions: {
-      input: { main: resolve(__dirname, 'index.html'), ...guideEntries },
+      input: { main: resolve(__dirname, 'index.html'), pokedex: resolve(__dirname, 'pokedex.html'), ...guideEntries },
     },
   },
 });

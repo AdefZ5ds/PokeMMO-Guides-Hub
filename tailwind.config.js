@@ -7,6 +7,7 @@ export default {
   darkMode: 'class',
   content: [
     './index.html',
+    './pokedex.html',
     './guides/**/*.html',
     './assets/js/**/*.js',
     './scripts/**/*.mjs',
