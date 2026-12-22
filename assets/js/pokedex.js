@@ -98,31 +98,41 @@ function parseRarity(r) {
 const normSeason = (s) => String(s).split('/').map((x) => x.trim()).filter(Boolean).map((x) => (x.toLowerCase() === 'all year' ? 'All year' : x[0].toUpperCase() + x.slice(1).toLowerCase()));
 const isHorde = (m) => /horde/i.test(m);
 const lvl = (s) => { const m = String(s).match(/\d+/); return m ? Number(m[0]) : 999; };
+const isSafari = (place) => /safari/i.test(place);
+const SEASONS = ['Spring', 'Summer', 'Autumn', 'Winter'];
+// PokeMMO rota la estación cada mes: ene/may/sep primavera, feb/jun/oct verano, mar/jul/nov otoño, abr/ago/dic invierno (fuente: PikaMMO).
+const currentSeason = () => SEASONS[new Date().getMonth() % 4];
 const memoBest = new Map();
-function computeBest(p) {
-  if (memoBest.has(p.dex)) return memoBest.get(p.dex);
-  const rows = p.locs.map((r) => {
-    const [region, place, method, level, season, rarity] = r;
+function computeBest(p, season) {
+  const key = `${p.dex}|${season}`;
+  if (memoBest.has(key)) return memoBest.get(key);
+  const allRows = p.locs.map((r) => {
+    const [region, place, method, level, seasonTxt, rarity] = r;
     const pr = parseRarity(rarity);
-    return { region, place, method, level, season, rarity, seasons: normSeason(season), ...pr, horde: isHorde(method) };
+    return { region, place, method, level, season: seasonTxt, rarity, seasons: normSeason(seasonTxt), ...pr, horde: isHorde(method), safari: isSafari(place) };
   });
-  const withPct = rows.filter((r) => r.pct !== null);
+  // Filas de la estación elegida (las de «todo el año» y las de estación desconocida cuentan en todas)
+  const rows = allRows.filter((r) => !r.seasons.length || r.seasons.includes(season) || r.seasons.includes('All year'));
   const rank = (a, b) =>
     (a.horde - b.horde) || (b.pct - a.pct) ||
     ((b.seasons.includes('All year') ? 1 : 0) - (a.seasons.includes('All year') ? 1 : 0)) || (lvl(a.level) - lvl(b.level));
-  const sorted = withPct.slice().sort(rank);
-  const specials = rows.filter((r) => r.pct === null);
+  // Zona Safari no se recomienda salvo que sea el único sitio
+  const nonSafari = rows.filter((r) => !r.safari);
+  const pool = nonSafari.length ? nonSafari : rows;
+  const safariOnly = rows.length > 0 && !nonSafari.length;
+  const poolPct = pool.filter((r) => r.pct !== null).sort(rank);
   let best = null;
-  if (sorted.length) {
-    const top = sorted[0];
-    // Estaciones y momentos del día en que ese mismo lugar y método alcanzan esa tasa
-    const same = sorted.filter((r) => r.region === top.region && r.place === top.place && r.method === top.method && r.pct === top.pct);
-    const seasons = [...new Set(same.flatMap((r) => r.seasons))];
-    const tods = [...new Set(same.flatMap((r) => r.tod))];
-    best = { ...top, seasons, tods, total: withPct.length };
+  if (poolPct.length) {
+    const top = poolPct[0];
+    // Momentos del día en que ese mismo lugar y método alcanzan esa tasa en esta estación
+    const same = poolPct.filter((r) => r.region === top.region && r.place === top.place && r.method === top.method && r.pct === top.pct);
+    best = { ...top, tods: [...new Set(same.flatMap((r) => r.tod))], total: poolPct.length };
   }
-  const out = { best, sorted: [...sorted, ...specials], specials, rows };
-  memoBest.set(p.dex, out);
+  const tableRank = (a, b) => (a.safari - b.safari) || ((a.pct === null) - (b.pct === null)) || rank(a, b);
+  const sorted = rows.slice().sort(tableRank);
+  const specials = pool.filter((r) => r.pct === null);
+  const out = { best, sorted, specials, rows, safariOnly, hasAny: allRows.length > 0 };
+  memoBest.set(key, out);
   return out;
 }
 
@@ -288,19 +298,26 @@ function renderShell() {
 }
 
 // ---------- Ficha ----------
-function bestBlock(p) {
-  const info = computeBest(p);
+const SEASON_ICON = { Spring: '🌸', Summer: '☀️', Autumn: '🍂', Winter: '❄️' };
+function seasonTabs(season) {
+  const cur = currentSeason();
+  return `<div class="dex-seasons" role="tablist" aria-label="${esc(tr('modal.season'))}">${SEASONS.map((x) => `<button type="button" role="tab" class="dex-season" data-season="${x}" aria-selected="${x === season}"><span aria-hidden="true">${SEASON_ICON[x]}</span> ${esc(seasonName(x))}${x === cur ? `<small>${esc(tr('modal.current'))}</small>` : ''}</button>`).join('')}</div>`;
+}
+
+function bestBlock(p, season) {
+  const info = computeBest(p, season);
   const b = info.best;
   let body;
   if (p.status === 'none') body = `<p class="dex-best-none">${esc(tr('modal.bestNone'))}</p>`;
   else if (p.status === 'partial' && !p.locs.length) body = `<p class="dex-best-none">${esc(tr('modal.bestTooBig'))}</p>`;
+  else if (info.hasAny && !info.rows.length) body = `<p class="dex-best-none">${esc(tr('modal.bestNoSeason', { season: seasonName(season) }))}</p>`;
   else if (!b) {
     if (info.specials.length) {
       const sp = info.specials[0];
-      body = `<p class="dex-best-place">${esc(sp.place)} <span class="dex-best-sub">· ${esc(regionName(sp.region))} · ${esc(methodName(sp.method))} · ${esc(tr('modal.level'))} ${esc(sp.level)}</span></p><p class="text-sm text-muted">${esc(tr('modal.bestSpecial', { r: sp.rarity }))}</p>`;
+      body = `<p class="dex-best-place">${esc(sp.place)} <span class="dex-best-sub">· ${esc(regionName(sp.region))} · ${esc(methodName(sp.method))} · ${esc(tr('modal.level'))} ${esc(sp.level)}</span></p><p class="text-sm text-muted">${esc(tr('modal.bestSpecial', { r: sp.rarity }))}</p>${info.safariOnly ? `<p class="text-sm text-muted">${esc(tr('modal.bestSafariOnly'))}</p>` : ''}`;
     } else body = `<p class="dex-best-none">${esc(tr('modal.bestNoWild'))}</p>${p.evo ? `<p class="mt-1 text-sm text-muted">${esc(tr('modal.evo'))}: ${esc(p.evo)}</p>` : ''}`;
   } else {
-    const when = [...b.seasons.map(seasonName), ...b.tods.map(todName)].join(' · ');
+    const when = b.tods.length ? b.tods.map(todName).join(' · ') : (b.seasons.includes('All year') ? seasonName('All year') : seasonName(season));
     body = `<p class="dex-best-place">${esc(b.place)} <span class="dex-best-sub">· ${esc(regionName(b.region))}</span></p>
       <dl class="dex-best-grid">
         <div><dt>${esc(tr('modal.method'))}</dt><dd>${esc(methodName(b.method))}</dd></div>
@@ -309,18 +326,19 @@ function bestBlock(p) {
         <div><dt>${esc(tr('modal.bestWhen'))}</dt><dd>${esc(when || '—')}</dd></div>
       </dl>
       ${b.horde ? `<p class="text-sm text-muted">${esc(tr('modal.bestHorde'))}</p>` : ''}
+      ${info.safariOnly ? `<p class="text-sm text-muted">${esc(tr('modal.bestSafariOnly'))}</p>` : ''}
       <p class="mt-1 text-xs text-muted">${esc(tr('modal.bestWhy'))}</p>`;
   }
   const partial = p.status === 'partial' && p.locs.length
     ? `<p class="dex-warn">⚠ ${esc(p.totalRows ? tr('modal.bestPartial', { total: p.totalRows }) : tr('modal.bestPartialNoTotal'))}${p.note ? ` <span class="text-muted">(${esc(p.note)})</span>` : ''}</p>` : '';
-  return `<section class="dex-best" aria-labelledby="dex-best-h"><h3 id="dex-best-h">🎯 ${esc(tr('modal.best'))}</h3>${body}${partial}</section>`;
+  return `<section class="dex-best" aria-labelledby="dex-best-h"><h3 id="dex-best-h">🎯 ${esc(tr('modal.best'))}</h3>${seasonTabs(season)}${body}${partial}</section>`;
 }
 
-function placesBlock(p, all) {
-  const { sorted } = computeBest(p);
+function placesBlock(p, all, season) {
+  const { sorted } = computeBest(p, season);
   if (sorted.length < 2) return '';
   const rows = all ? sorted : sorted.slice(0, 8);
-  return `<section class="dex-sec"><h3>${esc(tr('modal.others'))}</h3>
+  return `<section class="dex-sec"><h3>${esc(tr('modal.others'))} · ${esc(seasonName(season))}</h3>
     <div class="overflow-x-auto"><table class="dex-table"><thead><tr><th>${esc(tr('modal.region'))}</th><th>${esc(tr('modal.place'))}</th><th>${esc(tr('modal.method'))}</th><th>${esc(tr('modal.level'))}</th><th>${esc(tr('modal.season'))}</th><th>${esc(tr('modal.rarity'))}</th></tr></thead><tbody>
     ${rows.map((r) => `<tr><td>${esc(regionName(r.region))}</td><td>${esc(r.place)}</td><td>${esc(methodName(r.method))}</td><td>${esc(r.level)}</td><td>${esc(r.seasons.map(seasonName).join(' / '))}</td><td>${esc(rarityText(r.rarity))}</td></tr>`).join('')}
     </tbody></table></div>
@@ -328,7 +346,30 @@ function placesBlock(p, all) {
   </section>`;
 }
 
-function detailHtml(p, all = false) {
+let NAME_RX = null; let BY_NAME = null;
+function evoChain(p) {
+  if (!p.evo) return [];
+  if (!NAME_RX) {
+    BY_NAME = new Map(DATA.map((x) => [x.name.toLowerCase(), x.dex]));
+    const names = [...BY_NAME.keys()].sort((a, b) => b.length - a.length).map((n) => n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
+    NAME_RX = new RegExp(`(?<![A-Za-z])(${names.join('|')})(?![A-Za-z])`, 'gi');
+  }
+  const seen = []; 
+  for (const m of p.evo.matchAll(NAME_RX)) { const d = BY_NAME.get(m[1].toLowerCase()); if (d && !seen.includes(d)) seen.push(d); }
+  return seen.length >= 2 ? seen : [];
+}
+function evoBlock(p) {
+  const chain = evoChain(p);
+  const text = p.evo ? `<p class="dex-evo-text">${esc(p.evo)}</p>` : `<p class="dex-evo-text">${esc(tr('modal.noInfo'))}</p>`;
+  if (!chain.length) return `<section class="dex-sec"><h3>${esc(tr('modal.evo'))}</h3>${text}</section>`;
+  const items = chain.map((d) => {
+    const q = DATA.find((x) => x.dex === d);
+    return `<button type="button" class="dex-evo-mon" data-evo="${d}"${d === p.dex ? ' aria-current="true"' : ''} aria-label="${esc(tr('card.open', { name: q.name }))}"><img src="${SPRITE}${d}.gif" alt="" width="64" height="64" loading="lazy" data-sprite /><span class="dex-num">#${pad(d)}</span><span class="dex-evo-name">${esc(q.name)}</span></button>`;
+  }).join('<span class="dex-evo-arrow" aria-hidden="true">→</span>');
+  return `<section class="dex-sec"><h3>${esc(tr('modal.evo'))}</h3><div class="dex-evo">${items}</div><p class="text-xs text-muted">${esc(tr('modal.evoClick'))}</p>${text}</section>`;
+}
+
+function detailHtml(p, all = false, season = currentSeason()) {
   const m = mark(p.dex);
   const mu = matchups(p.types);
   const group = (test) => TYPES.filter((x) => test(mu[x])).map((x) => `${typeBadge(x)}${mu[x] === 4 || mu[x] === .25 ? `<small class="dex-x">×${mu[x]}</small>` : ''}`).join(' ');
@@ -342,8 +383,8 @@ function detailHtml(p, all = false) {
     <div class="min-w-0"><p class="dex-num">#${pad(p.dex)}</p><h2 class="dex-modal-title" id="dex-modal-title">${esc(p.name)}</h2><div class="dex-types">${p.types.map(typeBadge).join('')}</div></div>
     <button type="button" class="btn-ghost ml-auto !px-3" data-close aria-label="${esc(tr('modal.close'))}">✕</button>
   </header>
-  ${bestBlock(p)}
-  ${placesBlock(p, all)}
+  ${bestBlock(p, season)}
+  ${placesBlock(p, all, season)}
   <section class="dex-sec"><h3>${esc(tr('modal.types'))}</h3>
     <dl class="dex-mu"><div><dt>${esc(tr('modal.weak'))}</dt><dd>${weak || noData}</dd></div><div><dt>${esc(tr('modal.resist'))}</dt><dd>${res || noData}</dd></div><div><dt>${esc(tr('modal.immune'))}</dt><dd>${imm || '—'}</dd></div></dl>
     <p class="text-xs text-muted">${esc(tr('modal.typeNote'))}</p></section>
@@ -352,8 +393,8 @@ function detailHtml(p, all = false) {
     <div><dt>${esc(tr('modal.abilities'))}</dt><dd>${p.abilities.length || p.hidden ? esc([...p.abilities, p.hidden ? `${p.hidden} (${tr('modal.hidden')})` : ''].filter(Boolean).join(', ')) : noData}</dd></div>
     <div><dt>${esc(tr('modal.egg'))}</dt><dd>${p.egg.length ? esc(p.egg.join(', ')) : noData}</dd></div>
     <div><dt>${esc(tr('modal.gender'))}</dt><dd>${p.gender ? esc(p.gender) : noData}</dd></div>
-    <div><dt>${esc(tr('modal.evo'))}</dt><dd>${p.evo ? esc(p.evo) : noData}</dd></div>
   </dl></section>
+  ${evoBlock(p)}
   <section class="dex-sec"><div class="dex-marks dex-marks-row" data-dex="${p.dex}">
     ${tog('dex-t-seen', 's', m.s, tr('card.seen'))}${tog('dex-t-caught', 'c', m.c, tr('card.caught'))}${tog('dex-t-shiny', 'sh', m.sh, tr('card.shiny'))}</div></section>
   <p class="dex-src">${esc(tr('modal.sourceLine'))} ${slug ? `<a class="text-accent-text" href="https://www.pikammo.fr/Pokemmo/en/pokedex/${slug}" target="_blank" rel="noopener noreferrer">${esc(tr('modal.openWiki'))}</a>` : ''}</p>`;
@@ -372,12 +413,13 @@ function openDialog(html, { onClose } = {}) {
   if (!dlg.open) dlg.showModal();
   return dlg;
 }
-let openDex = null; let showAllPlaces = false;
-function openDetail(dex, all = false) {
+let openDex = null; let showAllPlaces = false; let modalSeason = currentSeason();
+function openDetail(dex, all = false, keep = false) {
   const p = mons().find((x) => x.dex === dex);
   if (!p) return;
   openDex = dex; showAllPlaces = all;
-  const d = openDialog(detailHtml(p, all), { onClose: () => { openDex = null; } });
+  if (!keep) modalSeason = currentSeason();
+  const d = openDialog(detailHtml(p, all, modalSeason), { onClose: () => { openDex = null; } });
   d.setAttribute('aria-labelledby', 'dex-modal-title');
 }
 
@@ -469,17 +511,19 @@ function bind() {
   root.addEventListener('input', (e) => { if (e.target.id === 'dex-q') { ui.q = e.target.value; renderGrid(); } });
   document.addEventListener('click', (e) => {
     if (!dlg || !dlg.open || !dlg.contains(e.target)) return;
-    const el = e.target.closest('[data-close],[data-act],[data-places]');
+    const el = e.target.closest('[data-close],[data-act],[data-places],[data-season],[data-evo]');
     if (!el) return;
     if (el.hasAttribute('data-close')) return dlg.close();
-    if (el.dataset.places) return openDetail(openDex, el.dataset.places === 'all');
+    if (el.dataset.places) return openDetail(openDex, el.dataset.places === 'all', true);
+    if (el.dataset.season) { modalSeason = el.dataset.season; const sc = dlg.scrollTop; openDetail(openDex, showAllPlaces, true); dlg.scrollTop = sc; return; }
+    if (el.dataset.evo) { openDetail(Number(el.dataset.evo), false, true); dlg.scrollTop = 0; return; }
     if (el.dataset.act && openDex) {
       applyAct(openDex, el.dataset.act);
       const scroll = dlg.scrollTop;
-      openDetail(openDex, showAllPlaces); dlg.scrollTop = scroll;
+      openDetail(openDex, showAllPlaces, true); dlg.scrollTop = scroll;
     }
   });
-  window.addEventListener('langchange', () => { memoBest.clear(); renderShell(); if (dlg?.open && openDex) openDetail(openDex, showAllPlaces); });
+  window.addEventListener('langchange', () => { memoBest.clear(); renderShell(); if (dlg?.open && openDex) openDetail(openDex, showAllPlaces, true); });
 }
 
 export async function startPokedex() {

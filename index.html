@@ -37,7 +37,7 @@
         </a>
         <ul class="ml-2 hidden items-center gap-4 text-sm font-medium lg:flex">
           <li><a class="hover:text-accent-text" href="#galeria" data-i18n="nav.gallery">Lista de Guías</a></li>
-          <li><a class="hover:text-accent-text" href="./pokedex.html" data-i18n="nav.pokedex">Pokédex</a></li>
+          <li><a class="btn-ghost !px-2 !py-1 inline-flex items-center" href="./pokedex.html" data-i18n-attr="aria-label:nav.pokedexAria;title:nav.pokedexAria" aria-label="Pokédex" title="Pokédex"><svg class="h-7 w-7" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect x="3" y="2.5" width="26" height="27" rx="5" fill="#dc2626" stroke="#7f1d1d" stroke-width="1.6"/><rect x="7" y="6.5" width="18" height="11" rx="2.2" fill="#bfe3f5" stroke="#7f1d1d" stroke-width="1.4"/><path d="M9.5 14.5l3.2-3.6 2.6 2.4 3-3.4 4.2 4.6z" fill="#3b82f6" opacity=".55"/><circle cx="9.8" cy="23" r="2.6" fill="#1e293b"/><circle cx="9.8" cy="23" r="1" fill="#e2e8f0"/><rect x="15" y="21" width="9" height="1.8" rx=".9" fill="#7f1d1d"/><rect x="15" y="24.3" width="6" height="1.8" rx=".9" fill="#7f1d1d"/></svg></a></li>
         </ul>
 
         <form role="search" class="ml-auto hidden max-w-xs flex-1 md:block" @submit.prevent="goToResults()">
@@ -73,7 +73,7 @@
       <div id="mobile-menu" x-show="menuOpen" x-cloak x-transition.opacity.duration.150ms class="max-h-[calc(100svh-3.5rem)] overflow-y-auto border-t border-line bg-bg lg:hidden">
         <div class="mx-auto flex max-w-6xl flex-col gap-5 px-4 py-4">
           <a href="#galeria" class="btn-primary w-full justify-center" @click="menuOpen = false"><span aria-hidden="true">📚</span> <span data-i18n="nav.gallery">Lista de Guías</span></a>
-          <a href="./pokedex.html" class="btn-ghost w-full justify-center"><span aria-hidden="true">📖</span> <span data-i18n="nav.pokedex">Pokédex</span></a>
+          <a class="btn-ghost !px-2 !py-1 inline-flex items-center w-full justify-center" href="./pokedex.html" data-i18n-attr="aria-label:nav.pokedexAria;title:nav.pokedexAria" aria-label="Pokédex" title="Pokédex"><svg class="h-7 w-7" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect x="3" y="2.5" width="26" height="27" rx="5" fill="#dc2626" stroke="#7f1d1d" stroke-width="1.6"/><rect x="7" y="6.5" width="18" height="11" rx="2.2" fill="#bfe3f5" stroke="#7f1d1d" stroke-width="1.4"/><path d="M9.5 14.5l3.2-3.6 2.6 2.4 3-3.4 4.2 4.6z" fill="#3b82f6" opacity=".55"/><circle cx="9.8" cy="23" r="2.6" fill="#1e293b"/><circle cx="9.8" cy="23" r="1" fill="#e2e8f0"/><rect x="15" y="21" width="9" height="1.8" rx=".9" fill="#7f1d1d"/><rect x="15" y="24.3" width="6" height="1.8" rx=".9" fill="#7f1d1d"/></svg></a>
 
           <form role="search" class="md:hidden" @submit.prevent="goToResults()">
             <label for="menu-search" class="sr-only" data-i18n="a11y.search">Buscar guías</label>

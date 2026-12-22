@@ -87,7 +87,7 @@ function page(g) {
         <img src="/assets/img/logo.svg" alt="" width="28" height="28" />
         <span class="hidden sm:inline">PokeMMO Guides Hub</span>
       </a>
-      <a class="text-sm font-semibold hover:text-accent-text" href="../pokedex.html" data-i18n="nav.pokedex">Pokédex</a>
+      <a class="btn-ghost !px-2 !py-1 inline-flex items-center" href="../pokedex.html" data-i18n-attr="aria-label:nav.pokedexAria;title:nav.pokedexAria" aria-label="Pokédex" title="Pokédex"><svg class="h-7 w-7" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect x="3" y="2.5" width="26" height="27" rx="5" fill="#dc2626" stroke="#7f1d1d" stroke-width="1.6"/><rect x="7" y="6.5" width="18" height="11" rx="2.2" fill="#bfe3f5" stroke="#7f1d1d" stroke-width="1.4"/><path d="M9.5 14.5l3.2-3.6 2.6 2.4 3-3.4 4.2 4.6z" fill="#3b82f6" opacity=".55"/><circle cx="9.8" cy="23" r="2.6" fill="#1e293b"/><circle cx="9.8" cy="23" r="1" fill="#e2e8f0"/><rect x="15" y="21" width="9" height="1.8" rx=".9" fill="#7f1d1d"/><rect x="15" y="24.3" width="6" height="1.8" rx=".9" fill="#7f1d1d"/></svg></a>
       <form role="search" action="../index.html" method="get" class="ml-auto hidden max-w-xs flex-1 md:block">
         <label for="nav-search" class="sr-only" data-i18n="a11y.search">Buscar guías</label>
         <div class="relative">

@@ -115,3 +115,10 @@
 - Ficha en ventana: lo primero es «Mejor lugar de captura» (mayor tasa entre los lugares registrados; hordas solo si no hay otro método; desempate: todo el año, menor nivel), luego otros lugares, tipos y debilidades (tabla de 5.ª gen., sin habilidades), stats, habilidades, grupo huevo, género y evolución.
 - Datos: nº, nombre y tipos de los 649 leídos de la Pokédex de PikaMMO; ficha completa (stats, habilidades, lugares) solo para los Pokémon ya recolectados (ver `scripts/content/pokedex-pikammo-raw.json`). El resto muestra «Sin dato fiable». Regenerar con `node scripts/build-pokedex-data.mjs`.
 - Pendiente/avisos: nombres solo en inglés (es/zh sin verificar); algunos lugares conservan el nombre en francés de PikaMMO; tablas muy grandes (p. ej. Zubat, Geodude) solo se leyeron como extracto o no se leyeron.
+
+## Ronda 15 · Pokédex: estaciones, icono y evolución (v22)
+- Ficha: pestañas Primavera / Verano / Otoño / Invierno dentro de «Mejor lugar de captura». Se abre sola la estación actual (por mes: ene/may/sep primavera, feb/jun/oct verano, mar/jul/nov otoño, abr/ago/dic invierno; fuente PikaMMO) y se puede cambiar a mano. No detecta eventos que aceleran la rotación (p. ej. Guerras Shiny).
+- El mejor lugar se calcula por estación (mayor tasa; hordas solo si no hay otro método; desempate menor nivel). La Zona Safari no se recomienda salvo que sea el único sitio (se avisa). Si PikaMMO no lista el Pokémon en esa estación, lo dice.
+- «Otros lugares» se filtra por la estación elegida.
+- Menú: el enlace «Pokédex» pasa a ser un icono (aparato Pokédex en SVG) con etiqueta de accesibilidad, en portada, guías y Pokédex.
+- Evolución: sprites clicables (abren la ficha de ese Pokémon). Se construyen leyendo los nombres del texto de evolución de PikaMMO, así que solo hay línea donde hay dato; las ramas (p. ej. Tyrogue) se muestran en fila.

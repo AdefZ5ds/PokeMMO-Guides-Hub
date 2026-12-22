@@ -328,3 +328,16 @@ h1, h2, h3, h4, .font-display { font-weight: 800; }
 .dex-form { display: grid; gap: .9rem; }
 .dex-form-btns { display: flex; justify-content: flex-end; gap: .5rem; }
 .dex-radios { display: grid; gap: .4rem; border: 0; padding: 0; font-size: .9rem; font-weight: 600; }
+/* Pokédex: pestañas de estación y línea evolutiva */
+.dex-seasons { display: flex; flex-wrap: wrap; gap: .4rem; margin: .5rem 0 .75rem; }
+.dex-season { display: inline-flex; align-items: center; gap: .3rem; padding: .3rem .7rem; border-radius: 999px; border: 2px solid rgb(var(--ink) / calc(var(--ink-a) * .6)); background: rgb(var(--surface) / .85); font-size: .8rem; font-weight: 800; cursor: pointer; color: inherit; }
+.dex-season small { font-size: .62rem; font-weight: 800; padding: .02rem .35rem; border-radius: 999px; background: #ca8a04; color: #fff; }
+.dex-season[aria-selected='true'] { background: rgb(var(--ink)); color: rgb(var(--bg)); border-color: transparent; }
+.dex-evo { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; margin-bottom: .4rem; }
+.dex-evo-arrow { font-weight: 800; color: rgb(var(--muted)); }
+.dex-evo-mon { display: flex; flex-direction: column; align-items: center; gap: .1rem; padding: .35rem .5rem; border-radius: .9rem; border: 2px solid rgb(var(--ink) / calc(var(--ink-a) * .5)); background: rgb(var(--surface) / .8); cursor: pointer; color: inherit; min-width: 5rem; }
+.dex-evo-mon:hover, .dex-evo-mon:focus-visible { border-color: #ca8a04; }
+.dex-evo-mon[aria-current='true'] { border-color: #16a34a; box-shadow: 0 0 0 2px rgb(22 163 74 / .35); }
+.dex-evo-mon img { width: 4rem; height: 4rem; object-fit: contain; image-rendering: pixelated; }
+.dex-evo-name { font-size: .75rem; font-weight: 800; }
+.dex-evo-text { font-size: .8rem; color: rgb(var(--muted)); overflow-wrap: anywhere; }

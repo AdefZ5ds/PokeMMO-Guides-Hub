@@ -21,7 +21,8 @@
     "searchPlaceholder": "搜索指南…",
     "gallery": "指南列表",
     "goals": "目标",
-    "pokedex": "宝可梦图鉴"
+    "pokedex": "宝可梦图鉴",
+    "pokedexAria": "宝可梦图鉴"
   },
   "hero": {
     "badge": "社区内容",
@@ -363,7 +364,7 @@
     "modal": {
       "close": "关闭",
       "best": "最佳捕获地点",
-      "bestWhy": "标准：已记录地点中遇见率最高（群战仅在没有其他方式时才计入）；相同时优先全年、等级较低。",
+      "bestWhy": "标准：所选季节中遇见率最高（群战仅在没有其他方式时计入；狩猎地带仅在没有其他地点时计入）；相同时优先等级较低。",
       "bestAt": "最佳时机 {{rate}}",
       "bestWhen": "最佳时机",
       "bestHorde": "这是群战：会同时出现多只宝可梦。",
@@ -398,7 +399,11 @@
       "openWiki": "在 PikaMMO 查看",
       "seenState": "已见过",
       "caughtState": "已捕获",
-      "bestTooBig": "无可靠数据：该宝可梦在 PikaMMO 的表格很大，未能完整读取。"
+      "bestTooBig": "无可靠数据：该宝可梦在 PikaMMO 的表格很大，未能完整读取。",
+      "current": "当前",
+      "bestNoSeason": "该季节无捕获数据：PikaMMO 未列出该宝可梦在{{season}}的出现地点。",
+      "bestSafariOnly": "仅出现在狩猎地带，因此在此推荐。",
+      "evoClick": "点击精灵图打开其资料。"
     },
     "stat": {
       "hp": "HP",

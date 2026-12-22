@@ -21,7 +21,8 @@
     "searchPlaceholder": "Search guides…",
     "gallery": "Guide List",
     "goals": "Goals",
-    "pokedex": "Pokédex"
+    "pokedex": "Pokédex",
+    "pokedexAria": "Pokédex"
   },
   "hero": {
     "badge": "Community content",
@@ -365,7 +366,7 @@
     "modal": {
       "close": "Close",
       "best": "Best capture location",
-      "bestWhy": "Criterion: highest encounter rate among the recorded places (hordes only count if there is no other method); ties go to year-round and lower level.",
+      "bestWhy": "Criterion: highest encounter rate in the chosen season (hordes only count if there is no other method; the Safari Zone only if there is nowhere else); ties go to the lower level.",
       "bestAt": "{{rate}} at its best",
       "bestWhen": "Best time",
       "bestHorde": "This is a horde: several Pokémon appear at once.",
@@ -400,7 +401,11 @@
       "openWiki": "Open on PikaMMO",
       "seenState": "Seen",
       "caughtState": "Caught",
-      "bestTooBig": "No reliable data: this Pokémon’s PikaMMO table is very large and could not be read in full."
+      "bestTooBig": "No reliable data: this Pokémon’s PikaMMO table is very large and could not be read in full.",
+      "current": "now",
+      "bestNoSeason": "No capture data for this season: PikaMMO does not list this Pokémon in {{season}}.",
+      "bestSafariOnly": "It only appears in the Safari Zone, which is why it is recommended here.",
+      "evoClick": "Tap a sprite to open its sheet."
     },
     "stat": {
       "hp": "HP",

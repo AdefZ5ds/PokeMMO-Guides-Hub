@@ -21,7 +21,8 @@
     "searchPlaceholder": "Buscar guías…",
     "gallery": "Lista de Guías",
     "goals": "Objetivos",
-    "pokedex": "Pokédex"
+    "pokedex": "Pokédex",
+    "pokedexAria": "Pokédex"
   },
   "hero": {
     "badge": "Contenido de la comunidad",
@@ -239,7 +240,7 @@
     "modal": {
       "close": "Cerrar",
       "best": "Mejor lugar de captura",
-      "bestWhy": "Criterio: mayor tasa de encuentro entre los lugares registrados (las hordas solo cuentan si no hay otro método); a igualdad, disponible todo el año y de menor nivel.",
+      "bestWhy": "Criterio: mayor tasa de encuentro en la estación elegida (las hordas solo cuentan si no hay otro método; la Zona Safari solo si no hay otro sitio); a igualdad, menor nivel.",
       "bestAt": "{{rate}} en su mejor momento",
       "bestWhen": "Mejor momento",
       "bestHorde": "Es una horda: los encuentros son de varios Pokémon a la vez.",
@@ -274,7 +275,11 @@
       "openWiki": "Ver ficha en PikaMMO",
       "seenState": "Visto",
       "caughtState": "Capturado",
-      "bestTooBig": "Sin dato fiable: la tabla de este Pokémon en PikaMMO es muy grande y no se pudo leer completa."
+      "bestTooBig": "Sin dato fiable: la tabla de este Pokémon en PikaMMO es muy grande y no se pudo leer completa.",
+      "current": "actual",
+      "bestNoSeason": "Sin dato de captura para esta estación: PikaMMO no lista este Pokémon en {{season}}.",
+      "bestSafariOnly": "Solo aparece en la Zona Safari, por eso se recomienda aquí.",
+      "evoClick": "Pulsa un sprite para abrir su ficha."
     },
     "stat": {
       "hp": "PS",
