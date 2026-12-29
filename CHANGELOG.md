@@ -122,3 +122,9 @@
 - «Otros lugares» se filtra por la estación elegida.
 - Menú: el enlace «Pokédex» pasa a ser un icono (aparato Pokédex en SVG) con etiqueta de accesibilidad, en portada, guías y Pokédex.
 - Evolución: sprites clicables (abren la ficha de ese Pokémon). Se construyen leyendo los nombres del texto de evolución de PikaMMO, así que solo hay línea donde hay dato; las ramas (p. ej. Tyrogue) se muestran en fila.
+
+
+## Ronda 16 · Guía Farmeo de Morimoto y Cynthia (v23)
+- Nueva guía de una sola página con secciones, tarjetas de equipo (Metagross, Dragonite, Gengar opcional), ganancias (48.300 con Amuleto Moneda marcado sin verificar), pasos numerados sin casillas, errores comunes y créditos de cierre (vídeo y foro; sin verificar cambios posteriores al 21/02/2025).
+- Aviso automático de estación en la sección de Cynthia (mes del dispositivo).
+- Nombres pasados a español oficial: «Manto Encubierto» → «Capa Furtiva» (existencia en PokeMMO sin confirmar), «Exp. Reamp» → «Repartir Experiencia», «Compensación» se mantiene. Contradicciones del PDF (naturalezas) señaladas en las tarjetas.

@@ -13,6 +13,7 @@ import { renderFarmeo } from './render-farmeo.mjs';
 import { renderEvs } from './render-evs.mjs';
 import { renderTeamDex } from './render-teamdex.mjs';
 import { renderHooh } from './render-hooh.mjs';
+import { renderMorimoto } from './render-morimoto.mjs';
 import { renderRusheo } from './render-rusheo.mjs';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
@@ -23,7 +24,7 @@ const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replac
 const SPRITE = 'https://cdn.jsdelivr.net/gh/PokeAPI/sprites@master/sprites/pokemon/versions/generation-v/black-white/animated/';
 
 // Guías con contenido interactivo propio (slug → renderizador)
-const custom = { 'derrotar-red': renderRed, 'raid-meloetta': renderMeloetta, 'farmeo-gimnasios': renderFarmeo, 'farmeo-gimnasios-2026': renderFarmeo, 'farmeo-gimnasios-starry': renderFarmeo, 'evs-spots': renderEvs, 'team-dex': renderTeamDex, 'raid-cresselia': renderCresselia, 'farmeo-hooh': renderHooh, 'rusheo-multiregion': renderRusheo };
+const custom = { 'derrotar-red': renderRed, 'raid-meloetta': renderMeloetta, 'farmeo-gimnasios': renderFarmeo, 'farmeo-gimnasios-2026': renderFarmeo, 'farmeo-gimnasios-starry': renderFarmeo, 'evs-spots': renderEvs, 'team-dex': renderTeamDex, 'raid-cresselia': renderCresselia, 'farmeo-hooh': renderHooh, 'farmeo-morimoto-cynthia': renderMorimoto, 'rusheo-multiregion': renderRusheo };
 
 function bodyHtml(g) {
   if (custom[g.slug]) return custom[g.slug](g);

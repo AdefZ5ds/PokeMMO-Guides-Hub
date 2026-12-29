@@ -234,6 +234,10 @@
     "rusheo-multiregion": {
       "title": "Multi-region rush with a single team",
       "description": "Route through all 5 regions in parallel with 4 Pokémon (Starmie, Cloyster, Sawk and Porygon-Z), with level caps per leg and saved progress."
+    },
+    "farmeo-morimoto-cynthia": {
+      "title": "Morimoto and Cynthia farming",
+      "description": "Strategy with two Metagross and a Dragonite to beat all 5 teams of Morimoto and Cynthia, with team, steps, earnings and a season notice."
     }
   },
   "gallery": {

@@ -95,6 +95,7 @@ const guideMods = [
   document.getElementById('gallery-data') && import('./gallery.js').then(sweep),
   document.getElementById('raid-guide') && import('./raid.js').then(sweep),
   document.getElementById('farmeo-guide') && import('./farmeo.js').then(sweep),
+  document.getElementById('season-notice') && import('./season-notice.js').then((m) => m.startSeasonNotice()),
   document.getElementById('rush-progress') && import('./rusheo.js').then(sweep),
 ].filter(Boolean);
 

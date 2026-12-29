@@ -730,6 +730,29 @@
       "popularity": 955,
       "image": "team-dex",
       "goal": "farm"
+    },
+    {
+      "slug": "farmeo-morimoto-cynthia",
+      "title": "Farmeo de Morimoto y Cynthia",
+      "description": "Estrategia con dos Metagross y un Dragonite para ganar los 5 equipos de Morimoto y Cynthia, con equipo, paso a paso, ganancias y aviso de estación.",
+      "category": "farming",
+      "tags": [
+        "morimoto",
+        "cynthia",
+        "farmeo",
+        "metagross",
+        "dragonite",
+        "gengar",
+        "revanchas",
+        "dinero"
+      ],
+      "lang": "es",
+      "sprite": 149,
+      "emoji": "🐉",
+      "added": "2026-12-29",
+      "popularity": 960,
+      "image": "farmeo-morimoto-cynthia",
+      "goal": "farm"
     }
   ],
   "goals": [

@@ -1,0 +1,64 @@
+{
+  "title": "Farmeo de Morimoto y Cynthia",
+  "intro": "Estrategia para ganar los 5 equipos de Morimoto y los 5 de Cynthia con el mismo montaje: dos Metagross que preparan el campo (Truco y Trampa Rocas) y un Dragonite que barre tras subirse el Ataque con Danza Dragón. Hay un Gengar opcional de respaldo.",
+  "statLabels": ["PS", "Ataque", "Defensa", "At. Esp.", "Def. Esp.", "Velocidad"],
+  "requirements": [
+    "Tener acceso a las revanchas de Morimoto y Cynthia.",
+    "Cynthia solo aparece en su casa en primavera y verano. La estación cambia cada mes: en otoño o invierno hay que esperar hasta dos meses.",
+    "Ambos tienen 5 equipos distintos, pero el montaje es el mismo para todos.",
+    "Costes y duración por vuelta: la guía no los indica.",
+    "Deja los huecos traseros para Pokémon de bajo nivel con Repartir Experiencia."
+  ],
+  "earnings": [
+    { "label": "Morimoto (pago base)", "value": "15.660" },
+    { "label": "Cynthia (pago base)", "value": "16.560" },
+    { "label": "Total base", "value": "32.220" },
+    { "label": "Total con Amuleto Moneda", "value": "48.300", "warn": true }
+  ],
+  "earningsNotes": [
+    "Cada uno paga 1,5 veces lo que un líder de gimnasio.",
+    "El total de 48.300 es la cifra citada en el vídeo; no la he verificado, así que tómala como orientativa.",
+    "El autor usa un Amuleto Riquezas al 75 %. Actívalo antes de Morimoto para encadenar a los dos y después repetir gimnasios (minuto 04:58 del vídeo).",
+    "La guía no da el pago individual con el amuleto, y no lo he calculado para no inventarlo."
+  ],
+  "team": [
+    { "name": "Metagross", "dex": 376, "level": 100, "item": "Pañuelo Elegido", "ability": "Cualquiera", "nature": "Alegre", "ivs": [31, 0, 31, 0, 31, 31], "evs": [252, "-", 6, "-", 252, "-"], "moves": ["Truco", "Trampa Rocas"], "role": "Prepara el campo: Truco al líder rival y Trampa Rocas. Lleva dos: si el primero cae tras el Truco y antes de las rocas, entra el segundo. Sirve cualquier Metagross; con 20-25 IVs o más en PS y defensas basta.", "check": "El PDF se contradice: la tarjeta dice naturaleza Alegre y el texto dice que ayuda la naturaleza Agitada. Compruébalo antes de criar." },
+    { "name": "Dragonite", "dex": 149, "level": 100, "item": "Capa Furtiva", "ability": "Compensación (recomendada)", "nature": "Alegre", "ivs": [31, 31, 31, "-", 31, 31], "evs": [6, 252, "-", "-", "-", 252], "moves": ["Terremoto", "Garra Dragón", "Velocidad Extrema", "Danza Dragón"], "role": "Barredor: sube con Danza Dragón (hasta +3; +2 puede limpiar pero arriesga tiradas). Terremoto contra Gengar (Morimoto) y Empoleon/Lucario (Cynthia). Velocidad Extrema solo contra Mamoswine, antes de su Canto Helado.", "check": "El PDF dice «Manto Encubierto», que no es un nombre oficial: el objeto que evita efectos secundarios (parálisis, quemadura) es la Capa Furtiva (Covert Cloak, de la 9.ª generación). No he podido confirmar que exista en PokeMMO. Además la tarjeta marca naturaleza Alegre y el texto dice «Firme»." },
+    { "name": "Gengar", "dex": 94, "level": 100, "item": "Banda Focus", "ability": "No indicada", "nature": "No indicada", "ivs": null, "ivsText": "No indicados en la guía (velocidad máxima)", "evs": ["-", "-", "-", "-", "-", "-"], "moves": ["Maquinación"], "alt": true, "role": "Respaldo opcional: el autor lo usó una vez en unas 80 victorias contra Morimoto y en 60 contra Cynthia. La guía no da el set completo; solo velocidad máxima, Banda Focus y Maquinación." }
+  ],
+  "morimoto": [
+    "Con el primer Metagross, usa Truco sobre el Pokémon inicial del rival.",
+    "Pon Trampa Rocas (con el segundo Metagross si hace falta).",
+    "Cambia a Dragonite. Truco de supervivencia: si el rival está atrapado en un ataque fuerte (como Rayo), deja que Metagross muera lanzando rocas para que Dragonite entre limpio y conserve Compensación.",
+    "Usa Danza Dragón tres veces (+3).",
+    "Barre con Garra Dragón, salvo contra Mamoswine (Velocidad Extrema) y contra Gengar (Terremoto; ojo con Cuerpo Maldito).",
+    "Opcional: Terremoto contra Jolteon."
+  ],
+  "cynthia": [
+    "Empieza igual que con Morimoto, dentro de su casa (solo en primavera o verano).",
+    "Pon las rocas aunque Lanzallamas te queme.",
+    "Danza Dragón hasta +2; +3 es más seguro, sobre todo contra Lickilicky.",
+    "Barre con Garra Dragón y usa Terremoto contra Empoleon y Lucario.",
+    "Todos los equipos de Cynthia llevan un Garchomp con Piel Tosca: guarda PS de sobra para el daño por contacto."
+  ],
+  "errors": [
+    "Usar Terremoto contra Eelektross: tiene Levitación y es inmune. Usa Garra Dragón, salvo contra el que va bloqueado con el Pañuelo Elegido.",
+    "No usar Velocidad Extrema contra Mamoswine.",
+    "Quedarse en +2 cuando se podía llegar a +3 (Lickilicky, Mamoswine).",
+    "No proteger la habilidad Compensación de Dragonite.",
+    "Golpear a Garchomp cuando a Dragonite le quedan casi 0 PS."
+  ],
+  "names": [
+    "«Manto Encubierto» → «Capa Furtiva» (Covert Cloak). No está confirmado que exista en PokeMMO.",
+    "«Exp. Reamp» → «Repartir Experiencia».",
+    "«Compensación» es el nombre oficial de Multiscale hasta la 8.ª generación (después se llama «Multiescamas»). PokeMMO usa los nombres de la 5.ª, así que se mantiene.",
+    "El resto de nombres de movimientos, objetos y naturalezas son los habituales en español; los escribo de memoria, no los he contrastado uno a uno."
+  ],
+  "author": "JinxedBoon",
+  "channel": "JinxedBoon (YouTube)",
+  "videoTitle": "Beat Morimoto and Cynthia QUICK and EASY!",
+  "videoUrl": "http://www.youtube.com/watch?v=sTgP_I-vImE",
+  "forumUrl": "https://forums.pokemmo.com/index.php?/topic/186192-morimotoand-cynthia-re-battles-guide/",
+  "forumAuthor": "Golfer",
+  "date": "21/02/2025"
+}
