@@ -2,11 +2,13 @@
 import { readFileSync } from 'node:fs';
 import { resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { esc, teamCard } from './lib/cards.mjs';
+import { esc, teamCard, img } from './lib/cards.mjs';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const d = JSON.parse(readFileSync(resolve(root, 'scripts/content/farmeo-morimoto-cynthia.json'), 'utf8'));
-const steps = (a) => `<ol class="!pl-6">${a.map((s) => `<li>${esc(s)}</li>`).join('')}</ol>`;
+const MOVES = /(Truco|Trampa Rocas|Danza Dragón|Garra Dragón|Velocidad Extrema|Terremoto|Maquinación)/g;
+const rich = (t) => esc(t).replace(MOVES, '<b>$1</b>');
+const steps = (a) => `<ol class="!pl-0 !list-none space-y-3">${a.map((s, i) => `<li class="flex gap-3 rounded-xl border border-line bg-surface p-3"><span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-accent font-bold text-white" aria-hidden="true">${i + 1}</span>${img(s.mon, d.dex[s.mon])}<div class="min-w-0"><h4 class="!m-0 font-bold"><span class="sr-only">Paso ${i + 1}: </span>${esc(s.t)}</h4><p class="!m-0 text-sm">${rich(s.d)}</p></div></li>`).join('')}</ol>`;
 const ul = (a) => `<ul>${a.map((s) => `<li>${esc(s)}</li>`).join('')}</ul>`;
 
 export function renderMorimoto() {
